@@ -26,9 +26,13 @@ is the oldest Spyhop that can use them (raise it when the templates use somethin
     export).
 - **Tables:** Sightings gets a hidden **SST** column (an instrument reading, water temperature, °C); the intermediate
   and line-transect templates switch on Effort's **Transect**, **Area** and **Stratum** (LEGNO, BLOCK, STRATUM).
-- **Rules** (`rules()`): the NARWC checks Error check applies (calves and counts, Number unknown, conditions on
-  watch, unidentified species, Mother and calf, the heading of travelling animals).
-- **Settings:** the NARWC export format, the Event log hidden, audio recording off.
+- **Rules** (`rules(fmt)`): the NARWC checks Error check applies (calves and counts, Number unknown, conditions on
+  watch, unidentified species, Mother and calf, the heading of travelling animals; line-transect: a sighting on a
+  survey line has its bearing and distance).
+- **index.json** (`write_index()`): each template's name, version, description, minimum Spyhop and zip, which Spyhop
+  reads (from the `main` branch) for Survey → Templates → Official templates. Push it with the templates.
+- **Settings:** the NARWC export format, the Event log hidden, audio recording off, the distance unit guessed (below 5 nm, above 5 m).
+- **Colors:** Effort entries by name (`COLORS`); species by `species_colors()`: Spyhop's own color for a species in its default list, else `SPECIES_PALETTE` in turn.
 - **Identity:** name = the folder name, version `VERSION`, a description per format, and the change notes `NOTES`.
 
 ## The lists

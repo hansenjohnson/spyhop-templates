@@ -3,8 +3,9 @@
     python3 build/build_templates.py <Spyhop source folder> [<out folder>]
 
 <out folder> defaults to this repository's top folder. Each template is written unzipped as <out>/<name>/ (Spyhop can
-use one by web address, e.g. https://github.com/<owner>/spyhop-templates/tree/main/narwc-pop) and zipped as
-<out>/zips/<name>.spyhop-template.zip. The lists come from build/lists/ (the full NARWC lists, from the NARWC User's
+use one by web address, e.g. https://github.com/hansenjohnson/spyhop-templates/tree/main/narwc-pop) and zipped as
+<out>/zips/<name>.spyhop-template.zip; <out>/index.json lists them for Spyhop's Survey → Templates → Official
+templates. The lists come from build/lists/ (the full NARWC lists, from the NARWC User's
 Guide v8; see build/lists/README.md). Change a template by changing this script or the lists, then rebuild and
 compare (git diff), so the three stay in step.
 """
@@ -169,6 +170,17 @@ def build(fmt: str) -> Path:
     return dest
 
 
+def write_index():
+    """index.json: the official templates, for Spyhop's Survey → Templates → Official templates (read from GitHub)."""
+    import json
+    items = [{"name": name, "version": VERSION, "description": what, "min_spyhop": MIN_SPYHOP,
+              "file": f"zips/{name}.spyhop-template.zip", "folder": f"{name}/"} for name, what in FORMATS.values()]
+    (OUT / "index.json").write_text(json.dumps({"format": 1, "templates": items}, indent=2, ensure_ascii=False) + "\n",
+                                    encoding="utf-8")
+
+
 if __name__ == "__main__":
     for f in FORMATS:
         print("built", build(f))
+    write_index()
+    print("wrote", OUT / "index.json")

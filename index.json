@@ -1,0 +1,29 @@
+{
+  "format": 1,
+  "templates": [
+    {
+      "name": "narwc-pop",
+      "version": "1.1",
+      "description": "For data submitted to the NARWC Sightings and Effort database in its POP (platforms of opportunity) format: opportunistic and directed surveys from ships or aircraft, on or off watch. The full NARWC lists, Effort entries with their leg codes, the NARWC rules and the NARWC export settings (Tools → NARWC).",
+      "min_spyhop": "0.84.0",
+      "file": "zips/narwc-pop.spyhop-template.zip",
+      "folder": "narwc-pop/"
+    },
+    {
+      "name": "narwc-intermediate",
+      "version": "1.1",
+      "description": "For data submitted to the NARWC Sightings and Effort database in its intermediate format: planned survey lines with break-offs to circle, without right-angle distances. The full NARWC lists, Effort entries with their leg codes, Transect, Area and Stratum, the NARWC rules and the NARWC export settings (Tools → NARWC).",
+      "min_spyhop": "0.84.0",
+      "file": "zips/narwc-intermediate.spyhop-template.zip",
+      "folder": "narwc-intermediate/"
+    },
+    {
+      "name": "narwc-line-transect",
+      "version": "1.1",
+      "description": "For data submitted to the NARWC Sightings and Effort database in its line-transect format: density-grade surveys along planned lines with dedicated observers. The full NARWC lists, Effort entries with their leg codes, Transect, Area and Stratum, the NARWC rules and the NARWC export settings (Tools → NARWC).",
+      "min_spyhop": "0.84.0",
+      "file": "zips/narwc-line-transect.spyhop-template.zip",
+      "folder": "narwc-line-transect/"
+    }
+  ]
+}

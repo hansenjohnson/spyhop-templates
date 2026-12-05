@@ -1,6 +1,6 @@
 # spyhop-templates
 
-Templates for [Spyhop](https://github.com/hansenjohnson/spyhop). Each folder is a template that Spyhop can use straight from its web address; `zips/` has the same templates as files, for computers without internet.
+Templates for [Spyhop](https://github.com/hansenjohnson/spyhop). Each folder is a template that Spyhop can use straight from its web address; `zips/` has the same templates as files, for computers without internet, and `index.json` lists them for Spyhop's **Survey → Templates → Official templates**.
 
 | Folder | Template | What it's for |
 |---|---|---|
@@ -22,11 +22,11 @@ Any template can be used on any platform, but **ask the database's data manager 
 
 ### 2. Use the template
 
-In Spyhop, **Survey → Templates → Get a template from the web**, paste the folder's address, e.g.
+In Spyhop, **Survey → Templates → Official templates** lists the templates in this repository: press **Check** beside the one you want. (Or, under **A template from the web**, paste a folder's address, e.g.
 
-    https://github.com/<owner>/spyhop-templates/tree/main/narwc-pop
+    https://github.com/hansenjohnson/spyhop-templates/tree/main/narwc-pop
 
-and press **Check** (or put the file from `zips/` in the templates folder and press **Select** on it). Spyhop shows what would change before you decide. The template brings:
+and press **Check**; or put the file from `zips/` in the templates folder and press **Select** on it.) Spyhop shows what would change before you decide. The template brings:
 
 - **Dropdowns with the full NARWC lists:** species (grouped; the less common ones hidden but found by typing their name or code; each with a marker color, repeating through the long list), behaviors, count precision, ID reliability, photos, sea state, visibility (with values in nautical miles), cloud, weather and glare. The tables store the labels; the NARWC codes go in at export.
 - **Effort entries with their leg codes** (the Effort list's Code): Start, OFF, End and ERROR are 0 (off watch); ON and DIRECTED 1 (transit); TRANSECT 2 (survey line); CROSS-LEG 3 (cross-leg); PHOTO-ID and FOLLOW 4 (circling). The watch codes in the file (LEGTYPE and LEGSTAGE) come from these.
@@ -39,12 +39,11 @@ and press **Check** (or put the file from `zips/` in the templates folder and pr
 
 ### 3. Set up the survey
 
-In **Settings → General → Altitude and reticles**:
-
-- **Altitude unit:** feet or meters, the unit Alt and the default observer altitude are recorded in (fixed once a survey starts). An aircraft's ALT is exported in it, and the cover sheet's Altitude is circled to match.
-- **Default observer altitude** (it fills in each new sighting's and Effort row's Alt), and **New rows' Alt from**: the default, or (on an aircraft) the GPS altitude from the NMEA inputs.
+In **Settings → General → Altitude and reticles**: the **Default observer altitude** (it fills in each new sighting's and Effort row's Alt), and **New rows' Alt from**: the default, or (on an aircraft) the GPS altitude from the NMEA inputs.
 
 In **Survey → Data collection** (fixed once a survey starts):
+
+- **Altitude unit:** feet or meters, the unit Alt and the default observer altitude are recorded in. An aircraft's ALT is exported in it, and the cover sheet's Altitude is circled to match.
 
 - **Survey monitored for all species listed in the species dropdown:** tick it when the observers watched for, and recorded, every species in the list. For an aerial survey, an unticked survey is exported as restricted (LEGTYPE 9 rather than 7).
 

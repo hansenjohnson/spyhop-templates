@@ -1,7 +1,7 @@
 {
   "spyhop_template": 3,
   "min_spyhop": "0.84.0",
-  "made_with": "0.84.0",
+  "made_with": "0.85.0",
   "includes": [],
   "identity": {
     "name": "narwc-pop",
