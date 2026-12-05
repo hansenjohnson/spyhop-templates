@@ -1,19 +1,19 @@
 {
   "spyhop_template": 3,
-  "min_spyhop": "0.82.0",
-  "made_with": "0.82.0",
+  "min_spyhop": "0.84.0",
+  "made_with": "0.84.0",
   "includes": [],
   "identity": {
     "name": "narwc-intermediate",
-    "version": "1.0",
+    "version": "1.1",
     "description": "For data submitted to the NARWC Sightings and Effort database in its intermediate format: planned survey lines with break-offs to circle, without right-angle distances. The full NARWC lists, Effort entries with their leg codes, Transect, Area and Stratum, the NARWC rules and the NARWC export settings (Tools → NARWC)."
   },
   "history": [
     {
       "date": "2026-12-05",
       "by": "Spyhop",
-      "changed": "narwc-intermediate 1.0",
-      "notes": "First version."
+      "changed": "narwc-intermediate 1.1",
+      "notes": "Species marker colors; short cue names (Blow, Body, Sub, Splash, Breach, Other); Alt in Effort; the distance unit guessed from the distance (below 5 nm, above 5 m); line-transect: a rule for the bearing and distance on a survey line."
     }
   ],
   "settings": {
@@ -22,10 +22,10 @@
     "bearing_reference": "M",
     "distance_unit": "nm",
     "map_distance_unit": "nm",
-    "unit_guess": false,
+    "unit_guess": true,
     "unit_guess_below": 5,
     "unit_guess_small": "nm",
-    "unit_guess_above": 10,
+    "unit_guess_above": 5,
     "unit_guess_large": "m",
     "mag_variation": "auto",
     "tracking_interval": 1,
@@ -63,7 +63,6 @@
     "keep_screen_on": false,
     "nmea_log_enabled": false,
     "nmea_log_timestamps": true,
-    "altitude_column": "auto",
     "observer_altitude": "",
     "altitude_source": "setting",
     "segment_column": "show",
@@ -134,8 +133,7 @@
     "show_track_on": "1",
     "show_track_off": "1",
     "show_track_errors": "0",
-    "label_survey_start": "1",
-    "label_survey_end": "1",
+    "show_survey_ends": "1",
     "fade_enabled": "0",
     "fade_min": "30",
     "overlay_colors": "{}"

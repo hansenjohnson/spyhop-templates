@@ -1,313 +1,313 @@
 name,code,definition,group,scientific_name,shown,color
-North Atlantic right whale,RIWH,North Atlantic right whale (Eubalaena glacialis).,Large whales,Eubalaena glacialis,yes,
-Humpback whale,HUWH,Humpback whale (Megaptera novaeangliae).,Large whales,Megaptera novaeangliae,yes,
-Fin whale,FIWH,Fin whale (Balaenoptera physalus).,Large whales,Balaenoptera physalus,yes,
-Sei whale,SEWH,Sei whale (Balaenoptera borealis).,Large whales,Balaenoptera borealis,yes,
-Blue whale,BLWH,Blue whale (Balaenoptera musculus).,Large whales,Balaenoptera musculus,yes,
-Sperm whale,SPWH,Sperm whale (Physeter macrocephalus).,Large whales,Physeter macrocephalus,yes,
-Bryde's whale,BRWH,Bryde's whale (Balaenoptera brydei).,Large whales,Balaenoptera brydei,no,
-Bowhead whale,BOWH,Bowhead whale (Balaena mysticetus).,Large whales,Balaena mysticetus,no,
-Gray whale,GRWH,Gray whale (Eschrichtius robustus).,Large whales,Eschrichtius robustus,no,
-Southern right whale,SRWH,Southern right whale (Eubalaena australis).,Large whales,Eubalaena australis,no,
-Fin or sei whale,UNFS,A large rorqual that was either a fin or a sei whale.,Large whales,Balaenoptera,yes,
-Bryde's or sei whale,UNBS,A rorqual that was either a Bryde's or a sei whale.,Large whales,Balaenoptera,no,
-Unidentified Balaenoptera,UNBA,"A rorqual of the genus Balaenoptera, species not known.",Large whales,Balaenoptera,no,
-Unidentified rorqual,UNRO,"A rorqual (baleen whale with throat grooves), species not known.",Large whales,Balaenopteridae,yes,
-Unidentified large whale,UNLW,A large whale whose species couldn't be told.,Large whales,Cetacea,yes,
-Unidentified whale,UNWH,A whale whose size and species couldn't be judged.,Large whales,Cetacea,yes,
-Minke whale,MIWH,Minke whale (Balaenoptera acutorostrata).,Medium whales,Balaenoptera acutorostrata,yes,
-Killer whale,KIWH,Killer whale (Orcinus orca).,Medium whales,Orcinus orca,yes,
-Cuvier's beaked whale,GOBW,Cuvier's beaked whale (Ziphius cavirostris).,Medium whales,Ziphius cavirostris,yes,
-Sowerby's beaked whale,SOBW,Sowerby's beaked whale (Mesoplodon bidens).,Medium whales,Mesoplodon bidens,yes,
-Northern bottlenose whale,NBWH,Northern bottlenose whale (Hyperoodon ampullatus).,Medium whales,Hyperoodon ampullatus,no,
-Blainville's beaked whale,BLBW,Blainville's beaked whale (Mesoplodon densirostris).,Medium whales,Mesoplodon densirostris,no,
-Gervais' beaked whale,GEBW,Gervais' beaked whale (Mesoplodon europaeus).,Medium whales,Mesoplodon europaeus,no,
-True's beaked whale,TRBW,True's beaked whale (Mesoplodon mirus).,Medium whales,Mesoplodon mirus,no,
-Mesoplodont beaked whale,BEWH,"A beaked whale of the genus Mesoplodon, species not known.",Medium whales,Mesoplodon,yes,
-Unidentified beaked whale,UNBW,"A beaked whale of any genus, species not known.",Medium whales,Ziphiidae,yes,
-Unidentified medium whale,UNMW,A medium-sized whale whose species couldn't be told.,Medium whales,Cetacea,yes,
-Common dolphin,SADO,Common dolphin (Delphinus delphis).,Small cetaceans,Delphinus delphis,yes,
-Atlantic white-sided dolphin,WSDO,Atlantic white-sided dolphin (Lagenorhynchus acutus).,Small cetaceans,Lagenorhynchus acutus,yes,
-White-beaked dolphin,WBDO,White-beaked dolphin (Lagenorhynchus albirostris).,Small cetaceans,Lagenorhynchus albirostris,yes,
-Risso's dolphin,GRAM,Risso's dolphin (Grampus griseus).,Small cetaceans,Grampus griseus,yes,
-Bottlenose dolphin,BODO,"A bottlenose dolphin, either species (common or Tamanend's).",Small cetaceans,Tursiops,yes,
-Common bottlenose dolphin (offshore),OBDO,"The common, or offshore, bottlenose dolphin, when told apart from Tamanend's.",Small cetaceans,Tursiops truncatus,no,
-Tamanend's bottlenose dolphin,TADO,"The coastal bottlenose dolphin of the western North Atlantic, when told apart from the common bottlenose.",Small cetaceans,Tursiops erebennus,no,
-Harbor porpoise,HAPO,Harbor porpoise (Phocoena phocoena).,Small cetaceans,Phocoena phocoena,yes,
-Pilot whale,PIWH,"A pilot whale, either species.",Small cetaceans,Globicephala,yes,
-Long-finned pilot whale,LFPW,Long-finned pilot whale (Globicephala melas).,Small cetaceans,Globicephala melas,no,
-Short-finned pilot whale,SFPW,Short-finned pilot whale (Globicephala macrorhynchus).,Small cetaceans,Globicephala macrorhynchus,no,
-Striped dolphin,STDO,Striped dolphin (Stenella coeruleoalba).,Small cetaceans,Stenella coeruleoalba,yes,
-Atlantic spotted dolphin,ASDO,Atlantic spotted dolphin (Stenella frontalis).,Small cetaceans,Stenella frontalis,yes,
-Pantropical spotted dolphin,PSDO,Pantropical spotted dolphin (Stenella attenuata).,Small cetaceans,Stenella attenuata,no,
-Spotted dolphin,SPDO,"A spotted dolphin, Atlantic or pantropical.",Small cetaceans,Stenella,no,
-Spinner dolphin,SNDO,Spinner dolphin (Stenella longirostris).,Small cetaceans,Stenella longirostris,no,
-Clymene dolphin,CLDO,Clymene dolphin (Stenella clymene).,Small cetaceans,Stenella clymene,no,
-Rough-toothed dolphin,RTDO,Rough-toothed dolphin (Steno bredanensis).,Small cetaceans,Steno bredanensis,no,
-Fraser's dolphin,FRDO,Fraser's dolphin (Lagenodelphis hosei).,Small cetaceans,Lagenodelphis hosei,no,
-False killer whale,FKWH,False killer whale (Pseudorca crassidens).,Small cetaceans,Pseudorca crassidens,no,
-Pygmy killer whale,PYKW,Pygmy killer whale (Feresa attenuata).,Small cetaceans,Feresa attenuata,no,
-Melon-headed whale,MHWH,Melon-headed whale (Peponocephala electra).,Small cetaceans,Peponocephala electra,no,
-Pygmy sperm whale,PSWH,Pygmy sperm whale (Kogia breviceps).,Small cetaceans,Kogia breviceps,no,
-Dwarf sperm whale,DSWH,Dwarf sperm whale (Kogia sima).,Small cetaceans,Kogia sima,no,
-Pygmy or dwarf sperm whale,UNKO,"A Kogia whale, species not known.",Small cetaceans,Kogia,no,
-Beluga,BELU,Beluga (Delphinapterus leucas).,Small cetaceans,Delphinapterus leucas,no,
-Narwhal,NARW,Narwhal (Monodon monoceros).,Small cetaceans,Monodon monoceros,no,
-Common or white-sided dolphin,UNCW,Either a common dolphin or an Atlantic white-sided dolphin.,Small cetaceans,Delphinidae,yes,
-Spotted or bottlenose dolphin,UNGD,Either a spotted dolphin or a bottlenose dolphin.,Small cetaceans,Delphinidae,no,
-Unidentified Lagenorhynchus,UNLD,"A white-sided or white-beaked dolphin, not told apart.",Small cetaceans,Lagenorhynchus,no,
-Unidentified Stenella,UNST,"A dolphin of the genus Stenella, species not known.",Small cetaceans,Stenella,no,
-Unidentified beaked dolphin,UNBD,"A dolphin with a distinct beak (Delphinus, Stenella or Tursiops), not identified further.",Small cetaceans,Delphinidae,no,
-Unidentified blackfish,UNBF,"A dark, round-headed whale (pilot, false killer, pygmy killer or melon-headed), not identified further.",Small cetaceans,Delphinidae,no,
-Unidentified small blackfish,UNSB,A pygmy killer whale or a melon-headed whale.,Small cetaceans,Delphinidae,no,
-Unidentified dolphin or porpoise,UNDO,A small toothed whale whose species couldn't be told.,Small cetaceans,Odontoceti,yes,
-Gray seal,GRSE,Gray seal (Halichoerus grypus).,Other marine mammals,Halichoerus grypus,yes,
-Harbor seal,HASE,Harbor seal (Phoca vitulina).,Other marine mammals,Phoca vitulina,yes,
-Harp seal,HPSE,Harp seal (Pagophilus groenlandicus).,Other marine mammals,Pagophilus groenlandicus,yes,
-Hooded seal,HOSE,Hooded seal (Cystophora cristata).,Other marine mammals,Cystophora cristata,no,
-Harp or gray seal,HGSE,Either a harp seal or a gray seal.,Other marine mammals,Phocidae,no,
-Bearded seal,BESE,Bearded seal (Erignathus barbatus).,Other marine mammals,Erignathus barbatus,no,
-Ringed seal,RISE,Ringed seal (Pusa hispida).,Other marine mammals,Pusa hispida,no,
-Walrus,WALR,Walrus (Odobenus rosmarus).,Other marine mammals,Odobenus rosmarus,no,
-Unidentified seal,UNSE,A seal whose species couldn't be told.,Other marine mammals,Phocidae,yes,
-Unidentified pinniped,PINN,"A seal, sea lion or walrus, not identified further.",Other marine mammals,Pinnipedia,no,
-West Indian manatee,MANA,West Indian manatee (Trichechus manatus).,Other marine mammals,Trichechus manatus,no,
-Polar bear,POBE,Polar bear (Ursus maritimus).,Other marine mammals,Ursus maritimus,no,
-Unidentified cetacean,UNCE,"A whale, dolphin or porpoise of any size, not identified further.",Other marine mammals,Cetacea,no,
-Unidentified marine mammal,UNMM,"A marine mammal that couldn't be placed further, usually something small that could be a seal or a porpoise.",Other marine mammals,Mammalia,yes,
-Leatherback turtle,LETU,Leatherback turtle (Dermochelys coriacea).,Sea turtles,Dermochelys coriacea,yes,
-Loggerhead turtle,LOTU,Loggerhead turtle (Caretta caretta).,Sea turtles,Caretta caretta,yes,
-Kemp's ridley turtle,RITU,Kemp's ridley turtle (Lepidochelys kempii).,Sea turtles,Lepidochelys kempii,yes,
-Green turtle,GRTU,Green turtle (Chelonia mydas).,Sea turtles,Chelonia mydas,yes,
-Hawksbill turtle,HATU,Hawksbill turtle (Eretmochelys imbricata).,Sea turtles,Eretmochelys imbricata,no,
-Olive ridley turtle,ORTU,Olive ridley turtle (Lepidochelys olivacea).,Sea turtles,Lepidochelys olivacea,no,
-Unidentified turtle,UNTU,A sea turtle whose species couldn't be told.,Sea turtles,Testudines,yes,
-Basking shark,BASH,Basking shark (Cetorhinus maximus).,Sharks,Cetorhinus maximus,yes,
-Blue shark,BLSH,Blue shark (Prionace glauca).,Sharks,Prionace glauca,yes,
-White shark,WTSH,White shark (Carcharodon carcharias).,Sharks,Carcharodon carcharias,yes,
-Whale shark,WHSH,Whale shark (Rhincodon typus).,Sharks,Rhincodon typus,no,
-Mako shark,MKSH,"A mako shark, either species.",Sharks,Isurus,no,
-Shortfin mako shark,SMSH,Shortfin mako shark (Isurus oxyrinchus).,Sharks,Isurus oxyrinchus,no,
-Longfin mako shark,LMSH,Longfin mako shark (Isurus paucus).,Sharks,Isurus paucus,no,
-Thresher shark,THSH,Thresher shark (Alopias).,Sharks,Alopias,no,
-Tiger shark,TISH,Tiger shark (Galeocerdo cuvier).,Sharks,Galeocerdo cuvier,no,
-Dusky shark,DUSH,Dusky shark (Carcharhinus obscurus).,Sharks,Carcharhinus obscurus,no,
-Hammerhead shark,HHSH,"A hammerhead shark, species not known.",Sharks,Sphyrna,no,
-Great hammerhead shark,GHSH,Great hammerhead shark (Sphyrna mokarran).,Sharks,Sphyrna mokarran,no,
-Angel shark,ANSH,Angel shark (Squatina dumerili).,Sharks,Squatina dumerili,no,
-Spiny dogfish,SDOG,Spiny dogfish (Squalus acanthias).,Sharks,Squalus acanthias,no,
-Unidentified shark,UNSH,"A shark whose species couldn't be told, or one not in this list.",Sharks,Selachii,yes,
-Ocean sunfish,OCSU,An ocean sunfish or a sharp-tailed mola (the code covers both).,Other fish,Molidae,yes,
-Bluefin tuna,BFTU,Bluefin tuna (Thunnus thynnus).,Other fish,Thunnus thynnus,yes,
-Yellowfin tuna,YFTU,Yellowfin tuna (Thunnus albacares).,Other fish,Thunnus albacares,no,
-Unidentified tuna,TUNS,Tuna whose species couldn't be told.,Other fish,Scombridae,yes,
-Swordfish,SWFI,Swordfish (Xiphias gladius).,Other fish,Xiphias gladius,no,
-White marlin,WHMA,White marlin (Tetrapturus albidus).,Other fish,Tetrapturus albidus,no,
-Other billfish,OTBI,"A marlin, sailfish or spearfish other than white marlin.",Other fish,Istiophoridae,no,
-Bluefish,BLFI,Bluefish (Pomatomus saltatrix).,Other fish,Pomatomus saltatrix,no,
-Mahi-mahi,MAHI,Mahi-mahi (Coryphaena hippurus).,Other fish,Coryphaena hippurus,no,
-Flying fish,FLFI,Flying fish (Exocoetidae).,Other fish,Exocoetidae,no,
-Fish school,SCFI,"A school of fish at the surface, species not known.",Other fish,,yes,
-Giant manta ray,MARA,Giant manta ray (Mobula birostris).,Other fish,Mobula birostris,no,
-Chilean devil ray,CDRA,Chilean devil ray (Mobula tarapacana).,Other fish,Mobula tarapacana,no,
-Manta or devil ray,MOBU,A manta or devil ray not identified to species.,Other fish,Mobula,yes,
-Cownose ray,CNRA,Cownose ray (Rhinoptera bonasus).,Other fish,Rhinoptera bonasus,no,
-School of rays,SCRA,"A group of rays, species not known.",Other fish,Batoidea,no,
-Unidentified ray,UNRA,"A ray whose species couldn't be told, or one not in this list.",Other fish,Batoidea,no,
-Unidentified fish,UNFI,"A fish whose species couldn't be told, or one not in this list.",Other fish,,yes,
-Jellyfish,JELL,Jellyfish of any kind not listed separately.,Other animals,,no,
-Lion's mane jellyfish,LMJE,Lion's mane jellyfish (Cyanea capillata).,Other animals,Cyanea capillata,no,
-Portuguese man o' war,PMOW,Portuguese man o' war (Physalia physalis).,Other animals,Physalia physalis,no,
-Zooplankton patch,ZOOP,A visible patch or slick of zooplankton at the surface.,Other animals,,no,
-American alligator,AMAL,American alligator (Alligator mississippiensis).,Other animals,Alligator mississippiensis,no,
-Unidentified animal,UNID,An animal that couldn't be placed in any group.,Other animals,,yes,
-Fishing vessel,FV-U,A fishing vessel of unknown or unlisted type.,Vessels,,yes,
-Fishing vessel - trawler or dragger,FV-T,Fishing vessel - trawler or dragger.,Vessels,,yes,
-Fishing vessel - gillnetter,FV-G,Fishing vessel - gillnetter.,Vessels,,yes,
-"Fishing vessel - pot or trap (lobster, crab)",FV-C,"Fishing vessel - pot or trap (lobster, crab).",Vessels,,yes,
-"Fishing vessel - fixed gear, type unknown",FV-F,"Fishing vessel - fixed gear, type unknown.",Vessels,,no,
-Fishing vessel - longliner,FV-L,Fishing vessel - longliner.,Vessels,,no,
-Fishing vessel - purse seiner,FV-P,Fishing vessel - purse seiner.,Vessels,,no,
-Fishing vessel - drift-netter,FV-D,Fishing vessel - drift-netter.,Vessels,,no,
-Fishing vessel - shrimper,FV-S,Fishing vessel - shrimper.,Vessels,,no,
-Fishing vessel - factory trawler,FV-Z,Fishing vessel - factory trawler.,Vessels,,no,
-Party (head) boat,FV-H,A fishing boat taking paying anglers.,Vessels,,no,
-Fishing vessel used for whale watching,FV-W,A fishing vessel running whale-watch trips.,Vessels,,no,
-Sport-fishing boat,SPFV,Sport-fishing boat.,Vessels,,yes,
-Recreational motorboat,RECV,Recreational motorboat.,Vessels,,yes,
-Personal watercraft,JETS,A jet ski or similar.,Vessels,,no,
-"Kayak, canoe, rowboat or paddleboard",KAYK,"Kayak, canoe, rowboat or paddleboard.",Vessels,,no,
-Sailing vessel,SV-U,A sailing vessel of unknown size.,Vessels,,yes,
-"Sailing vessel, large (over 50 ft)",SV-L,"Sailing vessel, large (over 50 ft).",Vessels,,no,
-"Sailing vessel, small (under 50 ft)",SV-S,"Sailing vessel, small (under 50 ft).",Vessels,,no,
-"Motor yacht, large",MY-L,"Motor yacht, large.",Vessels,,no,
-"Motor yacht, small",MY-S,"A motor yacht, larger than a recreational motorboat.",Vessels,,no,
-Whale-watching vessel,WHAL,Whale-watching vessel.,Vessels,,yes,
-Eco-tour boat,ECOT,A wildlife or dolphin-watching boat smaller than a typical whale-watch boat.,Vessels,,no,
-Merchant vessel,MV-U,A merchant ship of unknown or unlisted type.,Vessels,,yes,
-"Merchant vessel, large",MV-L,"Merchant vessel, large.",Vessels,,no,
-"Merchant vessel, small",MV-S,"Merchant vessel, small.",Vessels,,no,
-Container ship,MV-C,Container ship.,Vessels,,no,
-Tanker,MV-O,Tanker.,Vessels,,no,
-Tug with barge,MV-B,Tug with barge.,Vessels,,no,
-Tug alone,MV-T,Tug alone.,Vessels,,no,
-Cruise ship,CRSH,Cruise ship.,Vessels,,no,
-Ferry,FE-U,A ferry of unknown type.,Vessels,,no,
-"Ferry, conventional",FE-S,"Ferry, conventional.",Vessels,,no,
-"Ferry, high-speed",FE-H,"Ferry, high-speed.",Vessels,,no,
-Pilot boat,PIBO,Pilot boat.,Vessels,,no,
-Research vessel,RV-U,A research vessel of unknown size.,Vessels,,yes,
-"Research vessel, large",RV-L,"Research vessel, large.",Vessels,,no,
-"Research vessel, small",RV-S,"Research vessel, small.",Vessels,,no,
-"Research vessel, seismic survey",RV-G,"A research vessel profiling with its airgun arrays deployed (otherwise use Research vessel, large).",Vessels,,no,
-Coast Guard cutter,CG-C,Coast Guard cutter.,Vessels,,no,
-Coast Guard buoy tender,CG-B,Coast Guard buoy tender.,Vessels,,no,
-Coast Guard security patrol boat,CG-S,Coast Guard security patrol boat.,Vessels,,no,
-Coast Guard utility boat,CG-U,Coast Guard utility boat.,Vessels,,no,
-Law enforcement or security patrol vessel,LE-V,"Any patrol vessel, US Coast Guard included.",Vessels,,no,
-"Naval vessel, large",NV-L,"Naval vessel, large.",Vessels,,no,
-"Naval vessel, small",NV-S,"Naval vessel, small.",Vessels,,no,
-Submarine,NV-U,Submarine.,Vessels,,no,
-Offshore support vessel,CREW,"A crew-transfer or support vessel for offshore wind, dredging and similar work.",Vessels,,yes,
-Construction vessel - crane,CV-C,A construction ship or barge working as a crane.,Vessels,,yes,
-Construction vessel - pile driver,CV-P,A construction ship or barge driving piles.,Vessels,,yes,
-Construction vessel - rock dumper,CV-R,A construction ship or barge placing rock.,Vessels,,no,
-Construction vessel - other,CV-O,A construction ship or barge doing other work.,Vessels,,yes,
-Dredge,DR-U,"A dredge, activity not noted.",Vessels,,no,
-"Dredge, dredging",DR-W,"Dredge, dredging.",Vessels,,no,
-"Dredge, dumping",DR-D,"Dredge, dumping.",Vessels,,no,
-"Dredge, in transit",DR-T,"Dredge, in transit.",Vessels,,no,
-Drill ship,OI-L,Drill ship.,Vessels,,no,
-Unidentified vessel,UNVE,A vessel whose type couldn't be told.,Vessels,,yes,
-"Fishing gear, type unknown",FG-U,"Fixed fishing gear (buoys, high-flyers) whose type couldn't be told.",Fishing gear and aquaculture,,yes,
-"Lobster gear, inshore",FG-I,"Lobster gear, inshore.",Fishing gear and aquaculture,,yes,
-"Lobster gear, offshore",FG-O,"Lobster gear, offshore.",Fishing gear and aquaculture,,no,
-Crab pot,FG-C,Crab pot.,Fishing gear and aquaculture,,no,
-Sink gillnet,FG-G,Sink gillnet.,Fishing gear and aquaculture,,no,
-Drift net,FG-D,Drift net.,Fishing gear and aquaculture,,no,
-Pelagic longline,FG-L,Pelagic longline.,Fishing gear and aquaculture,,no,
-Aquaculture pens or facility,FG-A,Aquaculture pens or facility.,Fishing gear and aquaculture,,no,
-Cable or pipe laying,CABL,Laying of submarine cable or pipe (back in use since 2023 for wind-farm work).,Structures and activities,,no,
-Seismic survey (airguns),OI-S,Seismic exploration with airguns in use.,Structures and activities,,no,
-Explosion,EXPL,An underwater explosion or blasting.,Structures and activities,,no,
-Drilling rig,OI-D,Drilling rig.,Structures and activities,,no,
-Production platform,OI-P,Production platform.,Structures and activities,,no,
-Meteorological tower,METT,Meteorological tower.,Structures and activities,,no,
-Data buoy,OW-B,"An oceanographic, weather or other data buoy.",Structures and activities,,no,
-Autonomous sampler,RV-W,"A wave glider, AUV or other uncrewed sampler.",Structures and activities,,no,
-Sonobuoy,SONO,A deployed sonobuoy.,Structures and activities,,no,
-Helicopter,HELO,Helicopter.,Structures and activities,,no,
-Ghost fishing gear,DE-G,Loose or lost fishing gear adrift.,"Debris, pollution and fronts",,yes,
-Rope or line,DE-R,Loose rope or line in the water.,"Debris, pollution and fronts",,yes,
-Balloon,DE-B,One or more balloons.,"Debris, pollution and fronts",,yes,
-Plastic,DE-P,Plastic debris.,"Debris, pollution and fronts",,yes,
-Wood,DE-W,Wood debris.,"Debris, pollution and fronts",,no,
-Jetsam,DE-J,Other debris of human origin.,"Debris, pollution and fronts",,no,
-Flotsam,DE-F,Floating debris of natural origin.,"Debris, pollution and fronts",,no,
-Oil slick or sheen,DE-O,Oil slick or sheen.,"Debris, pollution and fronts",,no,
-Sargassum or weed line,DE-S,Patches or lines of Sargassum or other seaweed.,"Debris, pollution and fronts",,no,
-"Debris, other",DE-U,Debris or pollution of another or unknown kind.,"Debris, pollution and fronts",,no,
-Front,FRNT,A visible boundary between water masses.,"Debris, pollution and fronts",,no,
-Northern gannet,NOGA,Northern gannet (Sula bassanus).,Birds,Sula bassanus,no,
-Great shearwater,GRSH,Great shearwater (Puffinus gravis).,Birds,Puffinus gravis,no,
-Cory's shearwater,COSH,Cory's shearwater (Calonectris diomedea).,Birds,Calonectris diomedea,no,
-Sooty shearwater,SOSH,Sooty shearwater (Puffinus griseus).,Birds,Puffinus griseus,no,
-Manx shearwater,MASH,Manx shearwater (Puffinus puffinus).,Birds,Puffinus puffinus,no,
-Audubon's shearwater,AUSH,Audubon's shearwater (Puffinus lherminieri).,Birds,Puffinus lherminieri,no,
-Unidentified shearwater,UNSW,Unidentified shearwater (Procellariidae).,Birds,Procellariidae,no,
-Northern fulmar,NOFU,Northern fulmar (Fulmarus glacialis).,Birds,Fulmarus glacialis,no,
-Black-capped petrel,BCPE,Black-capped petrel (Pterodroma hasitata).,Birds,Pterodroma hasitata,no,
-Wilson's storm-petrel,WISP,Wilson's storm-petrel (Oceanites oceanicus).,Birds,Oceanites oceanicus,no,
-Leach's storm-petrel,LESP,Leach's storm-petrel (Oceanodroma leucorhoa).,Birds,Oceanodroma leucorhoa,no,
-Band-rumped storm-petrel,BSTP,Band-rumped storm-petrel (Oceanodroma castro).,Birds,Oceanodroma castro,no,
-White-faced storm-petrel,WFSP,White-faced storm-petrel (Pelagodroma marina).,Birds,Pelagodroma marina,no,
-Unidentified storm-petrel,UNSP,Unidentified storm-petrel.,Birds,,no,
-Red-billed tropicbird,RBTR,Red-billed tropicbird (Phaethon aethereus).,Birds,Phaethon aethereus,no,
-White-tailed tropicbird,WTTR,White-tailed tropicbird (Phaethon lepturus).,Birds,Phaethon lepturus,no,
-Masked booby,MABO,Masked booby (Sula dactylatra).,Birds,Sula dactylatra,no,
-Brown pelican,BRPE,Brown pelican (Pelecanus occidentalis).,Birds,Pelecanus occidentalis,no,
-Great cormorant,GRCO,Great cormorant (Phalacrocorax carbo).,Birds,Phalacrocorax carbo,no,
-Double-crested cormorant,DCCO,Double-crested cormorant (Phalacrocorax auritus).,Birds,Phalacrocorax auritus,no,
-Unidentified cormorant,UNCO,Unidentified cormorant (Phalacrocorax).,Birds,Phalacrocorax,no,
-Common loon,COLO,Common loon (Gavia immer).,Birds,Gavia immer,no,
-Red-throated loon,RTLO,Red-throated loon (Gavia stellata).,Birds,Gavia stellata,no,
-Unidentified loon,UNLO,Unidentified loon (Gavia).,Birds,Gavia,no,
-Horned grebe,HOGR,Horned grebe (Podiceps auritus).,Birds,Podiceps auritus,no,
-Great black-backed gull,GBBG,Great black-backed gull (Larus marinus).,Birds,Larus marinus,no,
-Herring gull,HERG,Herring gull (Larus argentatus).,Birds,Larus argentatus,no,
-Lesser black-backed gull,LBBG,Lesser black-backed gull (Larus fuscus).,Birds,Larus fuscus,no,
-Ring-billed gull,RBGU,Ring-billed gull (Larus delawarensis).,Birds,Larus delawarensis,no,
-Laughing gull,LAGU,Laughing gull (Larus atricilla).,Birds,Larus atricilla,no,
-Iceland gull,ICGU,Iceland gull (Larus glaucoides).,Birds,Larus glaucoides,no,
-Glaucous gull,GLGU,Glaucous gull (Larus hyperboreus).,Birds,Larus hyperboreus,no,
-Bonaparte's gull,BOGU,Bonaparte's gull (Larus philadelphia).,Birds,Larus philadelphia,no,
-Black-headed gull,BHGU,Black-headed gull (Larus ridibundus).,Birds,Larus ridibundus,no,
-Little gull,LIGU,Little gull (Larus minutus).,Birds,Larus minutus,no,
-Sabine's gull,SAGU,Sabine's gull (Xema sabini).,Birds,Xema sabini,no,
-Black-legged kittiwake,BLKI,Black-legged kittiwake (Rissa tridactyla).,Birds,Rissa tridactyla,no,
-Unidentified Larus gull,UNLG,Unidentified Larus gull (Larus).,Birds,Larus,no,
-Unidentified gull,UNGU,Unidentified gull (Laridae).,Birds,Laridae,no,
-Common tern,COTE,Common tern (Sterna hirundo).,Birds,Sterna hirundo,no,
-Arctic tern,ARTE,Arctic tern (Sterna paradisaea).,Birds,Sterna paradisaea,no,
-Roseate tern,ROST,Roseate tern (Sterna dougallii).,Birds,Sterna dougallii,no,
-Forster's tern,FOTE,Forster's tern (Sterna forsteri).,Birds,Sterna forsteri,no,
-Least tern,LETE,Least tern (Sterna antillarum).,Birds,Sterna antillarum,no,
-Royal tern,ROYT,Royal tern (Sterna maxima).,Birds,Sterna maxima,no,
-Sandwich tern,SATE,Sandwich tern (Sterna sandvicensis).,Birds,Sterna sandvicensis,no,
-Caspian tern,CATE,Caspian tern (Sterna caspia).,Birds,Sterna caspia,no,
-Black tern,BLTE,Black tern (Chlidonias niger).,Birds,Chlidonias niger,no,
-Bridled tern,BRTE,Bridled tern (Sterna anaethetus).,Birds,Sterna anaethetus,no,
-Sooty tern,SOTE,Sooty tern (Sterna fuscata).,Birds,Sterna fuscata,no,
-Brown noddy,BRNO,Brown noddy (Anous stolidus).,Birds,Anous stolidus,no,
-Unidentified tern,UNTE,Unidentified tern (Sterna).,Birds,Sterna,no,
-Unidentified crested tern (uncertain),UNCT,"Probably a crested tern (Royal, Sandwich and similar). The guide marks this code as not fully worked out (from Manomet data); check with URI before using it.",Birds,,no,
-Pomarine jaeger,POJA,Pomarine jaeger (Stercorarius pomarinus).,Birds,Stercorarius pomarinus,no,
-Parasitic jaeger,PAJA,Parasitic jaeger (Stercorarius parasiticus).,Birds,Stercorarius parasiticus,no,
-Long-tailed jaeger,LTJA,Long-tailed jaeger (Stercorarius longicaudus).,Birds,Stercorarius longicaudus,no,
-Unidentified jaeger,UNJA,Unidentified jaeger (Stercorarius).,Birds,Stercorarius,no,
-Great skua,GRSK,Great skua (Catharacta skua).,Birds,Catharacta skua,no,
-South polar skua,SPSK,South polar skua (Catharacta maccormicki).,Birds,Catharacta maccormicki,no,
-Unidentified skua,UNSK,Unidentified skua (Catharacta).,Birds,Catharacta,no,
-Dovekie,DOVE,Dovekie (Alle alle).,Birds,Alle alle,no,
-Atlantic puffin,ATPU,Atlantic puffin (Fratercula arctica).,Birds,Fratercula arctica,no,
-Razorbill,RAZO,Razorbill (Alca torda).,Birds,Alca torda,no,
-Common murre,COMU,Common murre (Uria aalge).,Birds,Uria aalge,no,
-Thick-billed murre,TBMU,Thick-billed murre (Uria lomvia).,Birds,Uria lomvia,no,
-Unidentified murre,UNMU,Unidentified murre (Uria).,Birds,Uria,no,
-Black guillemot,BLGU,Black guillemot (Cepphus grylle).,Birds,Cepphus grylle,no,
-Unidentified alcid (uncertain),UNAL,The guide marks this code as not fully worked out (from Manomet data); check with URI before using it.,Birds,,no,
-Unidentified large alcid (uncertain),UNLA,The guide marks this code as not fully worked out (from Manomet data); check with URI before using it.,Birds,,no,
-Unidentified small alcid (uncertain),UNSA,The guide marks this code as not fully worked out (from Manomet data); check with URI before using it.,Birds,,no,
-Unidentified large shearwater (uncertain),UNLS,The guide marks this code as not fully worked out (from Manomet data); check with URI before using it.,Birds,,no,
-Unidentified small shearwater (uncertain),UNSS,The guide marks this code as not fully worked out (from Manomet data); check with URI before using it.,Birds,,no,
-Common eider,COEI,Common eider (Somateria mollissima).,Birds,Somateria mollissima,no,
-Surf scoter,SUSC,Surf scoter (Melanitta perspicillata).,Birds,Melanitta perspicillata,no,
-White-winged scoter,WWSC,White-winged scoter (Melanitta fusca).,Birds,Melanitta fusca,no,
-Black scoter,BLSC,Black scoter (Melanitta nigra).,Birds,Melanitta nigra,no,
-Long-tailed duck,LTDU,Long-tailed duck (Clangula hyemalis).,Birds,Clangula hyemalis,no,
-Greater scaup (uncertain),GRSC,The guide marks this code as not fully worked out (from Manomet data); check with URI before using it.,Birds,Aythya marila,no,
-Unidentified scoter or scaup (uncertain),UNSC,The guide marks this code as not fully worked out (from Manomet data); check with URI before using it.,Birds,,no,
-Bufflehead,BUFF,Bufflehead (Bucephala albeola).,Birds,Bucephala albeola,no,
-Red-breasted merganser,RBME,Red-breasted merganser (Mergus serrator).,Birds,Mergus serrator,no,
-Unidentified merganser,UNME,Unidentified merganser.,Birds,,no,
-American black duck,ABDU,American black duck (Anas rubripes).,Birds,Anas rubripes,no,
-Mallard,MALL,Mallard (Anas platyrhynchos).,Birds,Anas platyrhynchos,no,
-Unidentified duck,UNDU,Unidentified duck (Anatidae).,Birds,Anatidae,no,
-Brant,ATBR,Brant (Branta bernicla).,Birds,Branta bernicla,no,
-Canada goose,CAGO,Canada goose (Branta canadensis).,Birds,Branta canadensis,no,
-Unidentified goose,UNGO,Unidentified goose.,Birds,,no,
-Red phalarope,REPH,Red phalarope (Phalaropus fulicarius).,Birds,Phalaropus fulicarius,no,
-Red-necked phalarope,RNPH,Red-necked phalarope (Phalaropus lobatus).,Birds,Phalaropus lobatus,no,
-Unidentified phalarope,UNPH,Unidentified phalarope (Phalaropus).,Birds,Phalaropus,no,
-Black-bellied plover,BBPL,Black-bellied plover (Pluvialis squatarola).,Birds,Pluvialis squatarola,no,
-Semipalmated plover,SPPL,Semipalmated plover (Charadrius semipalmatus).,Birds,Charadrius semipalmatus,no,
-Unidentified plover,UNPL,Unidentified plover (Charadriidae).,Birds,Charadriidae,no,
-Red knot,REKN,Red knot (Calidris canutus).,Birds,Calidris canutus,no,
-Ruddy turnstone,RUTS,Ruddy turnstone (Arenaria interpres).,Birds,Arenaria interpres,no,
-Dowitcher,DOWI,"A dowitcher, species not known.",Birds,Limnodromus,no,
-Marbled godwit,MAGW,Marbled godwit (Limosa fedoa).,Birds,Limosa fedoa,no,
-Whimbrel,WHIM,Whimbrel (Numenius phaeopus).,Birds,Numenius phaeopus,no,
-Unidentified shorebird,PEEP,Unidentified shorebird.,Birds,,no,
-Red-winged blackbird,RWBL,Red-winged blackbird (Agelaius phoeniceus).,Birds,Agelaius phoeniceus,no,
-Unidentified bird,UNBI,A bird that couldn't be placed in any group.,Birds,Aves,no,
+North Atlantic right whale,RIWH,North Atlantic right whale (Eubalaena glacialis).,Large whales,Eubalaena glacialis,yes,red
+Humpback whale,HUWH,Humpback whale (Megaptera novaeangliae).,Large whales,Megaptera novaeangliae,yes,darkorange
+Fin whale,FIWH,Fin whale (Balaenoptera physalus).,Large whales,Balaenoptera physalus,yes,royalblue
+Sei whale,SEWH,Sei whale (Balaenoptera borealis).,Large whales,Balaenoptera borealis,yes,teal
+Blue whale,BLWH,Blue whale (Balaenoptera musculus).,Large whales,Balaenoptera musculus,yes,navy
+Sperm whale,SPWH,Sperm whale (Physeter macrocephalus).,Large whales,Physeter macrocephalus,yes,saddlebrown
+Bryde's whale,BRWH,Bryde's whale (Balaenoptera brydei).,Large whales,Balaenoptera brydei,no,crimson
+Bowhead whale,BOWH,Bowhead whale (Balaena mysticetus).,Large whales,Balaena mysticetus,no,royalblue
+Gray whale,GRWH,Gray whale (Eschrichtius robustus).,Large whales,Eschrichtius robustus,no,darkorange
+Southern right whale,SRWH,Southern right whale (Eubalaena australis).,Large whales,Eubalaena australis,no,seagreen
+Fin or sei whale,UNFS,A large rorqual that was either a fin or a sei whale.,Large whales,Balaenoptera,yes,steelblue
+Bryde's or sei whale,UNBS,A rorqual that was either a Bryde's or a sei whale.,Large whales,Balaenoptera,no,darkviolet
+Unidentified Balaenoptera,UNBA,"A rorqual of the genus Balaenoptera, species not known.",Large whales,Balaenoptera,no,goldenrod
+Unidentified rorqual,UNRO,"A rorqual (baleen whale with throat grooves), species not known.",Large whales,Balaenopteridae,yes,gray
+Unidentified large whale,UNLW,A large whale whose species couldn't be told.,Large whales,Cetacea,yes,dimgray
+Unidentified whale,UNWH,A whale whose size and species couldn't be judged.,Large whales,Cetacea,yes,deepskyblue
+Minke whale,MIWH,Minke whale (Balaenoptera acutorostrata).,Medium whales,Balaenoptera acutorostrata,yes,mediumseagreen
+Killer whale,KIWH,Killer whale (Orcinus orca).,Medium whales,Orcinus orca,yes,sienna
+Cuvier's beaked whale,GOBW,Cuvier's beaked whale (Ziphius cavirostris).,Medium whales,Ziphius cavirostris,yes,deeppink
+Sowerby's beaked whale,SOBW,Sowerby's beaked whale (Mesoplodon bidens).,Medium whales,Mesoplodon bidens,yes,olivedrab
+Northern bottlenose whale,NBWH,Northern bottlenose whale (Hyperoodon ampullatus).,Medium whales,Hyperoodon ampullatus,no,teal
+Blainville's beaked whale,BLBW,Blainville's beaked whale (Mesoplodon densirostris).,Medium whales,Mesoplodon densirostris,no,slateblue
+Gervais' beaked whale,GEBW,Gervais' beaked whale (Mesoplodon europaeus).,Medium whales,Mesoplodon europaeus,no,tomato
+True's beaked whale,TRBW,True's beaked whale (Mesoplodon mirus).,Medium whales,Mesoplodon mirus,no,darkcyan
+Mesoplodont beaked whale,BEWH,"A beaked whale of the genus Mesoplodon, species not known.",Medium whales,Mesoplodon,yes,orchid
+Unidentified beaked whale,UNBW,"A beaked whale of any genus, species not known.",Medium whales,Ziphiidae,yes,peru
+Unidentified medium whale,UNMW,A medium-sized whale whose species couldn't be told.,Medium whales,Cetacea,yes,steelblue
+Common dolphin,SADO,Common dolphin (Delphinus delphis).,Small cetaceans,Delphinus delphis,yes,gold
+Atlantic white-sided dolphin,WSDO,Atlantic white-sided dolphin (Lagenorhynchus acutus).,Small cetaceans,Lagenorhynchus acutus,yes,khaki
+White-beaked dolphin,WBDO,White-beaked dolphin (Lagenorhynchus albirostris).,Small cetaceans,Lagenorhynchus albirostris,yes,firebrick
+Risso's dolphin,GRAM,Risso's dolphin (Grampus griseus).,Small cetaceans,Grampus griseus,yes,slategray
+Bottlenose dolphin,BODO,"A bottlenose dolphin, either species (common or Tamanend's).",Small cetaceans,Tursiops,yes,lightslategray
+Common bottlenose dolphin (offshore),OBDO,"The common, or offshore, bottlenose dolphin, when told apart from Tamanend's.",Small cetaceans,Tursiops truncatus,no,crimson
+Tamanend's bottlenose dolphin,TADO,"The coastal bottlenose dolphin of the western North Atlantic, when told apart from the common bottlenose.",Small cetaceans,Tursiops erebennus,no,royalblue
+Harbor porpoise,HAPO,Harbor porpoise (Phocoena phocoena).,Small cetaceans,Phocoena phocoena,yes,plum
+Pilot whale,PIWH,"A pilot whale, either species.",Small cetaceans,Globicephala,yes,darkorange
+Long-finned pilot whale,LFPW,Long-finned pilot whale (Globicephala melas).,Small cetaceans,Globicephala melas,no,black
+Short-finned pilot whale,SFPW,Short-finned pilot whale (Globicephala macrorhynchus).,Small cetaceans,Globicephala macrorhynchus,no,seagreen
+Striped dolphin,STDO,Striped dolphin (Stenella coeruleoalba).,Small cetaceans,Stenella coeruleoalba,yes,darkviolet
+Atlantic spotted dolphin,ASDO,Atlantic spotted dolphin (Stenella frontalis).,Small cetaceans,Stenella frontalis,yes,goldenrod
+Pantropical spotted dolphin,PSDO,Pantropical spotted dolphin (Stenella attenuata).,Small cetaceans,Stenella attenuata,no,deepskyblue
+Spotted dolphin,SPDO,"A spotted dolphin, Atlantic or pantropical.",Small cetaceans,Stenella,no,sienna
+Spinner dolphin,SNDO,Spinner dolphin (Stenella longirostris).,Small cetaceans,Stenella longirostris,no,deeppink
+Clymene dolphin,CLDO,Clymene dolphin (Stenella clymene).,Small cetaceans,Stenella clymene,no,olivedrab
+Rough-toothed dolphin,RTDO,Rough-toothed dolphin (Steno bredanensis).,Small cetaceans,Steno bredanensis,no,teal
+Fraser's dolphin,FRDO,Fraser's dolphin (Lagenodelphis hosei).,Small cetaceans,Lagenodelphis hosei,no,slateblue
+False killer whale,FKWH,False killer whale (Pseudorca crassidens).,Small cetaceans,Pseudorca crassidens,no,tomato
+Pygmy killer whale,PYKW,Pygmy killer whale (Feresa attenuata).,Small cetaceans,Feresa attenuata,no,darkcyan
+Melon-headed whale,MHWH,Melon-headed whale (Peponocephala electra).,Small cetaceans,Peponocephala electra,no,orchid
+Pygmy sperm whale,PSWH,Pygmy sperm whale (Kogia breviceps).,Small cetaceans,Kogia breviceps,no,peru
+Dwarf sperm whale,DSWH,Dwarf sperm whale (Kogia sima).,Small cetaceans,Kogia sima,no,steelblue
+Pygmy or dwarf sperm whale,UNKO,"A Kogia whale, species not known.",Small cetaceans,Kogia,no,firebrick
+Beluga,BELU,Beluga (Delphinapterus leucas).,Small cetaceans,Delphinapterus leucas,no,crimson
+Narwhal,NARW,Narwhal (Monodon monoceros).,Small cetaceans,Monodon monoceros,no,royalblue
+Common or white-sided dolphin,UNCW,Either a common dolphin or an Atlantic white-sided dolphin.,Small cetaceans,Delphinidae,yes,darkorange
+Spotted or bottlenose dolphin,UNGD,Either a spotted dolphin or a bottlenose dolphin.,Small cetaceans,Delphinidae,no,seagreen
+Unidentified Lagenorhynchus,UNLD,"A white-sided or white-beaked dolphin, not told apart.",Small cetaceans,Lagenorhynchus,no,darkviolet
+Unidentified Stenella,UNST,"A dolphin of the genus Stenella, species not known.",Small cetaceans,Stenella,no,goldenrod
+Unidentified beaked dolphin,UNBD,"A dolphin with a distinct beak (Delphinus, Stenella or Tursiops), not identified further.",Small cetaceans,Delphinidae,no,deepskyblue
+Unidentified blackfish,UNBF,"A dark, round-headed whale (pilot, false killer, pygmy killer or melon-headed), not identified further.",Small cetaceans,Delphinidae,no,sienna
+Unidentified small blackfish,UNSB,A pygmy killer whale or a melon-headed whale.,Small cetaceans,Delphinidae,no,deeppink
+Unidentified dolphin or porpoise,UNDO,A small toothed whale whose species couldn't be told.,Small cetaceans,Odontoceti,yes,silver
+Gray seal,GRSE,Gray seal (Halichoerus grypus).,Other marine mammals,Halichoerus grypus,yes,rosybrown
+Harbor seal,HASE,Harbor seal (Phoca vitulina).,Other marine mammals,Phoca vitulina,yes,tan
+Harp seal,HPSE,Harp seal (Pagophilus groenlandicus).,Other marine mammals,Pagophilus groenlandicus,yes,olivedrab
+Hooded seal,HOSE,Hooded seal (Cystophora cristata).,Other marine mammals,Cystophora cristata,no,teal
+Harp or gray seal,HGSE,Either a harp seal or a gray seal.,Other marine mammals,Phocidae,no,slateblue
+Bearded seal,BESE,Bearded seal (Erignathus barbatus).,Other marine mammals,Erignathus barbatus,no,tomato
+Ringed seal,RISE,Ringed seal (Pusa hispida).,Other marine mammals,Pusa hispida,no,darkcyan
+Walrus,WALR,Walrus (Odobenus rosmarus).,Other marine mammals,Odobenus rosmarus,no,orchid
+Unidentified seal,UNSE,A seal whose species couldn't be told.,Other marine mammals,Phocidae,yes,wheat
+Unidentified pinniped,PINN,"A seal, sea lion or walrus, not identified further.",Other marine mammals,Pinnipedia,no,peru
+West Indian manatee,MANA,West Indian manatee (Trichechus manatus).,Other marine mammals,Trichechus manatus,no,steelblue
+Polar bear,POBE,Polar bear (Ursus maritimus).,Other marine mammals,Ursus maritimus,no,firebrick
+Unidentified cetacean,UNCE,"A whale, dolphin or porpoise of any size, not identified further.",Other marine mammals,Cetacea,no,crimson
+Unidentified marine mammal,UNMM,"A marine mammal that couldn't be placed further, usually something small that could be a seal or a porpoise.",Other marine mammals,Mammalia,yes,royalblue
+Leatherback turtle,LETU,Leatherback turtle (Dermochelys coriacea).,Sea turtles,Dermochelys coriacea,yes,darkgreen
+Loggerhead turtle,LOTU,Loggerhead turtle (Caretta caretta).,Sea turtles,Caretta caretta,yes,olive
+Kemp's ridley turtle,RITU,Kemp's ridley turtle (Lepidochelys kempii).,Sea turtles,Lepidochelys kempii,yes,darkorange
+Green turtle,GRTU,Green turtle (Chelonia mydas).,Sea turtles,Chelonia mydas,yes,seagreen
+Hawksbill turtle,HATU,Hawksbill turtle (Eretmochelys imbricata).,Sea turtles,Eretmochelys imbricata,no,darkviolet
+Olive ridley turtle,ORTU,Olive ridley turtle (Lepidochelys olivacea).,Sea turtles,Lepidochelys olivacea,no,goldenrod
+Unidentified turtle,UNTU,A sea turtle whose species couldn't be told.,Sea turtles,Testudines,yes,yellowgreen
+Basking shark,BASH,Basking shark (Cetorhinus maximus).,Sharks,Cetorhinus maximus,yes,darkolivegreen
+Blue shark,BLSH,Blue shark (Prionace glauca).,Sharks,Prionace glauca,yes,deepskyblue
+White shark,WTSH,White shark (Carcharodon carcharias).,Sharks,Carcharodon carcharias,yes,darkslategray
+Whale shark,WHSH,Whale shark (Rhincodon typus).,Sharks,Rhincodon typus,no,sienna
+Mako shark,MKSH,"A mako shark, either species.",Sharks,Isurus,no,deeppink
+Shortfin mako shark,SMSH,Shortfin mako shark (Isurus oxyrinchus).,Sharks,Isurus oxyrinchus,no,olivedrab
+Longfin mako shark,LMSH,Longfin mako shark (Isurus paucus).,Sharks,Isurus paucus,no,teal
+Thresher shark,THSH,Thresher shark (Alopias).,Sharks,Alopias,no,slateblue
+Tiger shark,TISH,Tiger shark (Galeocerdo cuvier).,Sharks,Galeocerdo cuvier,no,tomato
+Dusky shark,DUSH,Dusky shark (Carcharhinus obscurus).,Sharks,Carcharhinus obscurus,no,darkcyan
+Hammerhead shark,HHSH,"A hammerhead shark, species not known.",Sharks,Sphyrna,no,orchid
+Great hammerhead shark,GHSH,Great hammerhead shark (Sphyrna mokarran).,Sharks,Sphyrna mokarran,no,peru
+Angel shark,ANSH,Angel shark (Squatina dumerili).,Sharks,Squatina dumerili,no,steelblue
+Spiny dogfish,SDOG,Spiny dogfish (Squalus acanthias).,Sharks,Squalus acanthias,no,firebrick
+Unidentified shark,UNSH,"A shark whose species couldn't be told, or one not in this list.",Sharks,Selachii,yes,crimson
+Ocean sunfish,OCSU,An ocean sunfish or a sharp-tailed mola (the code covers both).,Other fish,Molidae,yes,lightsteelblue
+Bluefin tuna,BFTU,Bluefin tuna (Thunnus thynnus).,Other fish,Thunnus thynnus,yes,royalblue
+Yellowfin tuna,YFTU,Yellowfin tuna (Thunnus albacares).,Other fish,Thunnus albacares,no,darkorange
+Unidentified tuna,TUNS,Tuna whose species couldn't be told.,Other fish,Scombridae,yes,seagreen
+Swordfish,SWFI,Swordfish (Xiphias gladius).,Other fish,Xiphias gladius,no,darkviolet
+White marlin,WHMA,White marlin (Tetrapturus albidus).,Other fish,Tetrapturus albidus,no,goldenrod
+Other billfish,OTBI,"A marlin, sailfish or spearfish other than white marlin.",Other fish,Istiophoridae,no,deepskyblue
+Bluefish,BLFI,Bluefish (Pomatomus saltatrix).,Other fish,Pomatomus saltatrix,no,sienna
+Mahi-mahi,MAHI,Mahi-mahi (Coryphaena hippurus).,Other fish,Coryphaena hippurus,no,deeppink
+Flying fish,FLFI,Flying fish (Exocoetidae).,Other fish,Exocoetidae,no,olivedrab
+Fish school,SCFI,"A school of fish at the surface, species not known.",Other fish,,yes,teal
+Giant manta ray,MARA,Giant manta ray (Mobula birostris).,Other fish,Mobula birostris,no,slateblue
+Chilean devil ray,CDRA,Chilean devil ray (Mobula tarapacana).,Other fish,Mobula tarapacana,no,tomato
+Manta or devil ray,MOBU,A manta or devil ray not identified to species.,Other fish,Mobula,yes,darkcyan
+Cownose ray,CNRA,Cownose ray (Rhinoptera bonasus).,Other fish,Rhinoptera bonasus,no,orchid
+School of rays,SCRA,"A group of rays, species not known.",Other fish,Batoidea,no,peru
+Unidentified ray,UNRA,"A ray whose species couldn't be told, or one not in this list.",Other fish,Batoidea,no,steelblue
+Unidentified fish,UNFI,"A fish whose species couldn't be told, or one not in this list.",Other fish,,yes,firebrick
+Jellyfish,JELL,Jellyfish of any kind not listed separately.,Other animals,,no,crimson
+Lion's mane jellyfish,LMJE,Lion's mane jellyfish (Cyanea capillata).,Other animals,Cyanea capillata,no,royalblue
+Portuguese man o' war,PMOW,Portuguese man o' war (Physalia physalis).,Other animals,Physalia physalis,no,darkorange
+Zooplankton patch,ZOOP,A visible patch or slick of zooplankton at the surface.,Other animals,,no,seagreen
+American alligator,AMAL,American alligator (Alligator mississippiensis).,Other animals,Alligator mississippiensis,no,darkviolet
+Unidentified animal,UNID,An animal that couldn't be placed in any group.,Other animals,,yes,goldenrod
+Fishing vessel,FV-U,A fishing vessel of unknown or unlisted type.,Vessels,,yes,deepskyblue
+Fishing vessel - trawler or dragger,FV-T,Fishing vessel - trawler or dragger.,Vessels,,yes,sienna
+Fishing vessel - gillnetter,FV-G,Fishing vessel - gillnetter.,Vessels,,yes,deeppink
+"Fishing vessel - pot or trap (lobster, crab)",FV-C,"Fishing vessel - pot or trap (lobster, crab).",Vessels,,yes,olivedrab
+"Fishing vessel - fixed gear, type unknown",FV-F,"Fishing vessel - fixed gear, type unknown.",Vessels,,no,teal
+Fishing vessel - longliner,FV-L,Fishing vessel - longliner.,Vessels,,no,slateblue
+Fishing vessel - purse seiner,FV-P,Fishing vessel - purse seiner.,Vessels,,no,tomato
+Fishing vessel - drift-netter,FV-D,Fishing vessel - drift-netter.,Vessels,,no,darkcyan
+Fishing vessel - shrimper,FV-S,Fishing vessel - shrimper.,Vessels,,no,orchid
+Fishing vessel - factory trawler,FV-Z,Fishing vessel - factory trawler.,Vessels,,no,peru
+Party (head) boat,FV-H,A fishing boat taking paying anglers.,Vessels,,no,steelblue
+Fishing vessel used for whale watching,FV-W,A fishing vessel running whale-watch trips.,Vessels,,no,firebrick
+Sport-fishing boat,SPFV,Sport-fishing boat.,Vessels,,yes,crimson
+Recreational motorboat,RECV,Recreational motorboat.,Vessels,,yes,royalblue
+Personal watercraft,JETS,A jet ski or similar.,Vessels,,no,darkorange
+"Kayak, canoe, rowboat or paddleboard",KAYK,"Kayak, canoe, rowboat or paddleboard.",Vessels,,no,seagreen
+Sailing vessel,SV-U,A sailing vessel of unknown size.,Vessels,,yes,darkviolet
+"Sailing vessel, large (over 50 ft)",SV-L,"Sailing vessel, large (over 50 ft).",Vessels,,no,goldenrod
+"Sailing vessel, small (under 50 ft)",SV-S,"Sailing vessel, small (under 50 ft).",Vessels,,no,deepskyblue
+"Motor yacht, large",MY-L,"Motor yacht, large.",Vessels,,no,sienna
+"Motor yacht, small",MY-S,"A motor yacht, larger than a recreational motorboat.",Vessels,,no,deeppink
+Whale-watching vessel,WHAL,Whale-watching vessel.,Vessels,,yes,olivedrab
+Eco-tour boat,ECOT,A wildlife or dolphin-watching boat smaller than a typical whale-watch boat.,Vessels,,no,teal
+Merchant vessel,MV-U,A merchant ship of unknown or unlisted type.,Vessels,,yes,slateblue
+"Merchant vessel, large",MV-L,"Merchant vessel, large.",Vessels,,no,tomato
+"Merchant vessel, small",MV-S,"Merchant vessel, small.",Vessels,,no,darkcyan
+Container ship,MV-C,Container ship.,Vessels,,no,orchid
+Tanker,MV-O,Tanker.,Vessels,,no,peru
+Tug with barge,MV-B,Tug with barge.,Vessels,,no,steelblue
+Tug alone,MV-T,Tug alone.,Vessels,,no,firebrick
+Cruise ship,CRSH,Cruise ship.,Vessels,,no,crimson
+Ferry,FE-U,A ferry of unknown type.,Vessels,,no,royalblue
+"Ferry, conventional",FE-S,"Ferry, conventional.",Vessels,,no,darkorange
+"Ferry, high-speed",FE-H,"Ferry, high-speed.",Vessels,,no,seagreen
+Pilot boat,PIBO,Pilot boat.,Vessels,,no,darkviolet
+Research vessel,RV-U,A research vessel of unknown size.,Vessels,,yes,goldenrod
+"Research vessel, large",RV-L,"Research vessel, large.",Vessels,,no,deepskyblue
+"Research vessel, small",RV-S,"Research vessel, small.",Vessels,,no,sienna
+"Research vessel, seismic survey",RV-G,"A research vessel profiling with its airgun arrays deployed (otherwise use Research vessel, large).",Vessels,,no,deeppink
+Coast Guard cutter,CG-C,Coast Guard cutter.,Vessels,,no,olivedrab
+Coast Guard buoy tender,CG-B,Coast Guard buoy tender.,Vessels,,no,teal
+Coast Guard security patrol boat,CG-S,Coast Guard security patrol boat.,Vessels,,no,slateblue
+Coast Guard utility boat,CG-U,Coast Guard utility boat.,Vessels,,no,tomato
+Law enforcement or security patrol vessel,LE-V,"Any patrol vessel, US Coast Guard included.",Vessels,,no,darkcyan
+"Naval vessel, large",NV-L,"Naval vessel, large.",Vessels,,no,orchid
+"Naval vessel, small",NV-S,"Naval vessel, small.",Vessels,,no,peru
+Submarine,NV-U,Submarine.,Vessels,,no,steelblue
+Offshore support vessel,CREW,"A crew-transfer or support vessel for offshore wind, dredging and similar work.",Vessels,,yes,firebrick
+Construction vessel - crane,CV-C,A construction ship or barge working as a crane.,Vessels,,yes,crimson
+Construction vessel - pile driver,CV-P,A construction ship or barge driving piles.,Vessels,,yes,royalblue
+Construction vessel - rock dumper,CV-R,A construction ship or barge placing rock.,Vessels,,no,darkorange
+Construction vessel - other,CV-O,A construction ship or barge doing other work.,Vessels,,yes,seagreen
+Dredge,DR-U,"A dredge, activity not noted.",Vessels,,no,darkviolet
+"Dredge, dredging",DR-W,"Dredge, dredging.",Vessels,,no,goldenrod
+"Dredge, dumping",DR-D,"Dredge, dumping.",Vessels,,no,deepskyblue
+"Dredge, in transit",DR-T,"Dredge, in transit.",Vessels,,no,sienna
+Drill ship,OI-L,Drill ship.,Vessels,,no,deeppink
+Unidentified vessel,UNVE,A vessel whose type couldn't be told.,Vessels,,yes,gray
+"Fishing gear, type unknown",FG-U,"Fixed fishing gear (buoys, high-flyers) whose type couldn't be told.",Fishing gear and aquaculture,,yes,darkorange
+"Lobster gear, inshore",FG-I,"Lobster gear, inshore.",Fishing gear and aquaculture,,yes,olivedrab
+"Lobster gear, offshore",FG-O,"Lobster gear, offshore.",Fishing gear and aquaculture,,no,teal
+Crab pot,FG-C,Crab pot.,Fishing gear and aquaculture,,no,slateblue
+Sink gillnet,FG-G,Sink gillnet.,Fishing gear and aquaculture,,no,tomato
+Drift net,FG-D,Drift net.,Fishing gear and aquaculture,,no,darkcyan
+Pelagic longline,FG-L,Pelagic longline.,Fishing gear and aquaculture,,no,orchid
+Aquaculture pens or facility,FG-A,Aquaculture pens or facility.,Fishing gear and aquaculture,,no,peru
+Cable or pipe laying,CABL,Laying of submarine cable or pipe (back in use since 2023 for wind-farm work).,Structures and activities,,no,steelblue
+Seismic survey (airguns),OI-S,Seismic exploration with airguns in use.,Structures and activities,,no,firebrick
+Explosion,EXPL,An underwater explosion or blasting.,Structures and activities,,no,crimson
+Drilling rig,OI-D,Drilling rig.,Structures and activities,,no,royalblue
+Production platform,OI-P,Production platform.,Structures and activities,,no,darkorange
+Meteorological tower,METT,Meteorological tower.,Structures and activities,,no,seagreen
+Data buoy,OW-B,"An oceanographic, weather or other data buoy.",Structures and activities,,no,darkviolet
+Autonomous sampler,RV-W,"A wave glider, AUV or other uncrewed sampler.",Structures and activities,,no,goldenrod
+Sonobuoy,SONO,A deployed sonobuoy.,Structures and activities,,no,deepskyblue
+Helicopter,HELO,Helicopter.,Structures and activities,,no,sienna
+Ghost fishing gear,DE-G,Loose or lost fishing gear adrift.,"Debris, pollution and fronts",,yes,chocolate
+Rope or line,DE-R,Loose rope or line in the water.,"Debris, pollution and fronts",,yes,deeppink
+Balloon,DE-B,One or more balloons.,"Debris, pollution and fronts",,yes,olivedrab
+Plastic,DE-P,Plastic debris.,"Debris, pollution and fronts",,yes,teal
+Wood,DE-W,Wood debris.,"Debris, pollution and fronts",,no,slateblue
+Jetsam,DE-J,Other debris of human origin.,"Debris, pollution and fronts",,no,tomato
+Flotsam,DE-F,Floating debris of natural origin.,"Debris, pollution and fronts",,no,darkcyan
+Oil slick or sheen,DE-O,Oil slick or sheen.,"Debris, pollution and fronts",,no,orchid
+Sargassum or weed line,DE-S,Patches or lines of Sargassum or other seaweed.,"Debris, pollution and fronts",,no,peru
+"Debris, other",DE-U,Debris or pollution of another or unknown kind.,"Debris, pollution and fronts",,no,sienna
+Front,FRNT,A visible boundary between water masses.,"Debris, pollution and fronts",,no,steelblue
+Northern gannet,NOGA,Northern gannet (Sula bassanus).,Birds,Sula bassanus,no,firebrick
+Great shearwater,GRSH,Great shearwater (Puffinus gravis).,Birds,Puffinus gravis,no,crimson
+Cory's shearwater,COSH,Cory's shearwater (Calonectris diomedea).,Birds,Calonectris diomedea,no,royalblue
+Sooty shearwater,SOSH,Sooty shearwater (Puffinus griseus).,Birds,Puffinus griseus,no,darkorange
+Manx shearwater,MASH,Manx shearwater (Puffinus puffinus).,Birds,Puffinus puffinus,no,seagreen
+Audubon's shearwater,AUSH,Audubon's shearwater (Puffinus lherminieri).,Birds,Puffinus lherminieri,no,darkviolet
+Unidentified shearwater,UNSW,Unidentified shearwater (Procellariidae).,Birds,Procellariidae,no,goldenrod
+Northern fulmar,NOFU,Northern fulmar (Fulmarus glacialis).,Birds,Fulmarus glacialis,no,deepskyblue
+Black-capped petrel,BCPE,Black-capped petrel (Pterodroma hasitata).,Birds,Pterodroma hasitata,no,sienna
+Wilson's storm-petrel,WISP,Wilson's storm-petrel (Oceanites oceanicus).,Birds,Oceanites oceanicus,no,deeppink
+Leach's storm-petrel,LESP,Leach's storm-petrel (Oceanodroma leucorhoa).,Birds,Oceanodroma leucorhoa,no,olivedrab
+Band-rumped storm-petrel,BSTP,Band-rumped storm-petrel (Oceanodroma castro).,Birds,Oceanodroma castro,no,teal
+White-faced storm-petrel,WFSP,White-faced storm-petrel (Pelagodroma marina).,Birds,Pelagodroma marina,no,slateblue
+Unidentified storm-petrel,UNSP,Unidentified storm-petrel.,Birds,,no,tomato
+Red-billed tropicbird,RBTR,Red-billed tropicbird (Phaethon aethereus).,Birds,Phaethon aethereus,no,darkcyan
+White-tailed tropicbird,WTTR,White-tailed tropicbird (Phaethon lepturus).,Birds,Phaethon lepturus,no,orchid
+Masked booby,MABO,Masked booby (Sula dactylatra).,Birds,Sula dactylatra,no,peru
+Brown pelican,BRPE,Brown pelican (Pelecanus occidentalis).,Birds,Pelecanus occidentalis,no,steelblue
+Great cormorant,GRCO,Great cormorant (Phalacrocorax carbo).,Birds,Phalacrocorax carbo,no,firebrick
+Double-crested cormorant,DCCO,Double-crested cormorant (Phalacrocorax auritus).,Birds,Phalacrocorax auritus,no,crimson
+Unidentified cormorant,UNCO,Unidentified cormorant (Phalacrocorax).,Birds,Phalacrocorax,no,royalblue
+Common loon,COLO,Common loon (Gavia immer).,Birds,Gavia immer,no,darkorange
+Red-throated loon,RTLO,Red-throated loon (Gavia stellata).,Birds,Gavia stellata,no,seagreen
+Unidentified loon,UNLO,Unidentified loon (Gavia).,Birds,Gavia,no,darkviolet
+Horned grebe,HOGR,Horned grebe (Podiceps auritus).,Birds,Podiceps auritus,no,goldenrod
+Great black-backed gull,GBBG,Great black-backed gull (Larus marinus).,Birds,Larus marinus,no,deepskyblue
+Herring gull,HERG,Herring gull (Larus argentatus).,Birds,Larus argentatus,no,sienna
+Lesser black-backed gull,LBBG,Lesser black-backed gull (Larus fuscus).,Birds,Larus fuscus,no,deeppink
+Ring-billed gull,RBGU,Ring-billed gull (Larus delawarensis).,Birds,Larus delawarensis,no,olivedrab
+Laughing gull,LAGU,Laughing gull (Larus atricilla).,Birds,Larus atricilla,no,teal
+Iceland gull,ICGU,Iceland gull (Larus glaucoides).,Birds,Larus glaucoides,no,slateblue
+Glaucous gull,GLGU,Glaucous gull (Larus hyperboreus).,Birds,Larus hyperboreus,no,tomato
+Bonaparte's gull,BOGU,Bonaparte's gull (Larus philadelphia).,Birds,Larus philadelphia,no,darkcyan
+Black-headed gull,BHGU,Black-headed gull (Larus ridibundus).,Birds,Larus ridibundus,no,orchid
+Little gull,LIGU,Little gull (Larus minutus).,Birds,Larus minutus,no,peru
+Sabine's gull,SAGU,Sabine's gull (Xema sabini).,Birds,Xema sabini,no,steelblue
+Black-legged kittiwake,BLKI,Black-legged kittiwake (Rissa tridactyla).,Birds,Rissa tridactyla,no,firebrick
+Unidentified Larus gull,UNLG,Unidentified Larus gull (Larus).,Birds,Larus,no,crimson
+Unidentified gull,UNGU,Unidentified gull (Laridae).,Birds,Laridae,no,royalblue
+Common tern,COTE,Common tern (Sterna hirundo).,Birds,Sterna hirundo,no,darkorange
+Arctic tern,ARTE,Arctic tern (Sterna paradisaea).,Birds,Sterna paradisaea,no,seagreen
+Roseate tern,ROST,Roseate tern (Sterna dougallii).,Birds,Sterna dougallii,no,darkviolet
+Forster's tern,FOTE,Forster's tern (Sterna forsteri).,Birds,Sterna forsteri,no,goldenrod
+Least tern,LETE,Least tern (Sterna antillarum).,Birds,Sterna antillarum,no,deepskyblue
+Royal tern,ROYT,Royal tern (Sterna maxima).,Birds,Sterna maxima,no,sienna
+Sandwich tern,SATE,Sandwich tern (Sterna sandvicensis).,Birds,Sterna sandvicensis,no,deeppink
+Caspian tern,CATE,Caspian tern (Sterna caspia).,Birds,Sterna caspia,no,olivedrab
+Black tern,BLTE,Black tern (Chlidonias niger).,Birds,Chlidonias niger,no,teal
+Bridled tern,BRTE,Bridled tern (Sterna anaethetus).,Birds,Sterna anaethetus,no,slateblue
+Sooty tern,SOTE,Sooty tern (Sterna fuscata).,Birds,Sterna fuscata,no,tomato
+Brown noddy,BRNO,Brown noddy (Anous stolidus).,Birds,Anous stolidus,no,darkcyan
+Unidentified tern,UNTE,Unidentified tern (Sterna).,Birds,Sterna,no,orchid
+Unidentified crested tern (uncertain),UNCT,"Probably a crested tern (Royal, Sandwich and similar). The guide marks this code as not fully worked out (from Manomet data); check with URI before using it.",Birds,,no,peru
+Pomarine jaeger,POJA,Pomarine jaeger (Stercorarius pomarinus).,Birds,Stercorarius pomarinus,no,steelblue
+Parasitic jaeger,PAJA,Parasitic jaeger (Stercorarius parasiticus).,Birds,Stercorarius parasiticus,no,firebrick
+Long-tailed jaeger,LTJA,Long-tailed jaeger (Stercorarius longicaudus).,Birds,Stercorarius longicaudus,no,crimson
+Unidentified jaeger,UNJA,Unidentified jaeger (Stercorarius).,Birds,Stercorarius,no,royalblue
+Great skua,GRSK,Great skua (Catharacta skua).,Birds,Catharacta skua,no,darkorange
+South polar skua,SPSK,South polar skua (Catharacta maccormicki).,Birds,Catharacta maccormicki,no,seagreen
+Unidentified skua,UNSK,Unidentified skua (Catharacta).,Birds,Catharacta,no,darkviolet
+Dovekie,DOVE,Dovekie (Alle alle).,Birds,Alle alle,no,goldenrod
+Atlantic puffin,ATPU,Atlantic puffin (Fratercula arctica).,Birds,Fratercula arctica,no,deepskyblue
+Razorbill,RAZO,Razorbill (Alca torda).,Birds,Alca torda,no,sienna
+Common murre,COMU,Common murre (Uria aalge).,Birds,Uria aalge,no,deeppink
+Thick-billed murre,TBMU,Thick-billed murre (Uria lomvia).,Birds,Uria lomvia,no,olivedrab
+Unidentified murre,UNMU,Unidentified murre (Uria).,Birds,Uria,no,teal
+Black guillemot,BLGU,Black guillemot (Cepphus grylle).,Birds,Cepphus grylle,no,slateblue
+Unidentified alcid (uncertain),UNAL,The guide marks this code as not fully worked out (from Manomet data); check with URI before using it.,Birds,,no,tomato
+Unidentified large alcid (uncertain),UNLA,The guide marks this code as not fully worked out (from Manomet data); check with URI before using it.,Birds,,no,darkcyan
+Unidentified small alcid (uncertain),UNSA,The guide marks this code as not fully worked out (from Manomet data); check with URI before using it.,Birds,,no,orchid
+Unidentified large shearwater (uncertain),UNLS,The guide marks this code as not fully worked out (from Manomet data); check with URI before using it.,Birds,,no,peru
+Unidentified small shearwater (uncertain),UNSS,The guide marks this code as not fully worked out (from Manomet data); check with URI before using it.,Birds,,no,steelblue
+Common eider,COEI,Common eider (Somateria mollissima).,Birds,Somateria mollissima,no,firebrick
+Surf scoter,SUSC,Surf scoter (Melanitta perspicillata).,Birds,Melanitta perspicillata,no,crimson
+White-winged scoter,WWSC,White-winged scoter (Melanitta fusca).,Birds,Melanitta fusca,no,royalblue
+Black scoter,BLSC,Black scoter (Melanitta nigra).,Birds,Melanitta nigra,no,darkorange
+Long-tailed duck,LTDU,Long-tailed duck (Clangula hyemalis).,Birds,Clangula hyemalis,no,seagreen
+Greater scaup (uncertain),GRSC,The guide marks this code as not fully worked out (from Manomet data); check with URI before using it.,Birds,Aythya marila,no,darkviolet
+Unidentified scoter or scaup (uncertain),UNSC,The guide marks this code as not fully worked out (from Manomet data); check with URI before using it.,Birds,,no,goldenrod
+Bufflehead,BUFF,Bufflehead (Bucephala albeola).,Birds,Bucephala albeola,no,deepskyblue
+Red-breasted merganser,RBME,Red-breasted merganser (Mergus serrator).,Birds,Mergus serrator,no,sienna
+Unidentified merganser,UNME,Unidentified merganser.,Birds,,no,deeppink
+American black duck,ABDU,American black duck (Anas rubripes).,Birds,Anas rubripes,no,olivedrab
+Mallard,MALL,Mallard (Anas platyrhynchos).,Birds,Anas platyrhynchos,no,teal
+Unidentified duck,UNDU,Unidentified duck (Anatidae).,Birds,Anatidae,no,slateblue
+Brant,ATBR,Brant (Branta bernicla).,Birds,Branta bernicla,no,tomato
+Canada goose,CAGO,Canada goose (Branta canadensis).,Birds,Branta canadensis,no,darkcyan
+Unidentified goose,UNGO,Unidentified goose.,Birds,,no,orchid
+Red phalarope,REPH,Red phalarope (Phalaropus fulicarius).,Birds,Phalaropus fulicarius,no,peru
+Red-necked phalarope,RNPH,Red-necked phalarope (Phalaropus lobatus).,Birds,Phalaropus lobatus,no,steelblue
+Unidentified phalarope,UNPH,Unidentified phalarope (Phalaropus).,Birds,Phalaropus,no,firebrick
+Black-bellied plover,BBPL,Black-bellied plover (Pluvialis squatarola).,Birds,Pluvialis squatarola,no,crimson
+Semipalmated plover,SPPL,Semipalmated plover (Charadrius semipalmatus).,Birds,Charadrius semipalmatus,no,royalblue
+Unidentified plover,UNPL,Unidentified plover (Charadriidae).,Birds,Charadriidae,no,darkorange
+Red knot,REKN,Red knot (Calidris canutus).,Birds,Calidris canutus,no,seagreen
+Ruddy turnstone,RUTS,Ruddy turnstone (Arenaria interpres).,Birds,Arenaria interpres,no,darkviolet
+Dowitcher,DOWI,"A dowitcher, species not known.",Birds,Limnodromus,no,goldenrod
+Marbled godwit,MAGW,Marbled godwit (Limosa fedoa).,Birds,Limosa fedoa,no,deepskyblue
+Whimbrel,WHIM,Whimbrel (Numenius phaeopus).,Birds,Numenius phaeopus,no,sienna
+Unidentified shorebird,PEEP,Unidentified shorebird.,Birds,,no,deeppink
+Red-winged blackbird,RWBL,Red-winged blackbird (Agelaius phoeniceus).,Birds,Agelaius phoeniceus,no,olivedrab
+Unidentified bird,UNBI,A bird that couldn't be placed in any group.,Birds,Aves,no,sienna
 Other,,A species not in this list: fill in the right one after the survey.,,,yes,black

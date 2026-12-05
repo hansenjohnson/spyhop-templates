@@ -4,9 +4,9 @@ Templates for [Spyhop](https://github.com/hansenjohnson/spyhop). Each folder is 
 
 | Folder | Template | What it's for |
 |---|---|---|
-| `narwc-pop/` | narwc-pop 1.0 | NARWC Sightings and Effort database, POP (platforms of opportunity) format |
-| `narwc-intermediate/` | narwc-intermediate 1.0 | NARWC, intermediate format |
-| `narwc-line-transect/` | narwc-line-transect 1.0 | NARWC, line-transect format |
+| `narwc-pop/` | narwc-pop 1.1 | NARWC Sightings and Effort database, POP (platforms of opportunity) format |
+| `narwc-intermediate/` | narwc-intermediate 1.1 | NARWC, intermediate format |
+| `narwc-line-transect/` | narwc-line-transect 1.1 | NARWC, line-transect format |
 
 ## Collecting data for NARWC
 
@@ -16,7 +16,7 @@ The three `narwc-` templates set Spyhop up to collect data for the **North Atlan
 
 - **POP:** opportunistic and directed surveys, from ships or aircraft. The simplest: observers are on or off watch, with no planned lines. **The database currently accepts shipboard POP files**, so this is the one to use from a ship.
 - **Intermediate:** planned survey lines with break-offs to circle on sightings, but no right-angle distances. Suits aerial teams.
-- **Line-transect:** density-grade surveys along planned lines with dedicated observers. On-effort sightings need declination angles (or a strip): if your team records them, add a Sightings column for them and map it in Tools → NARWC → Field mapping; otherwise the export lists the sightings that need them.
+- **Line-transect:** density-grade surveys along planned lines with dedicated observers. On-effort sightings need declination angles (or a strip). Spyhop works out a sighting's position from its bearing and distance, and the angles and right-angle distance can be worked out from that and the altitude, so the template has a rule that a sighting on a survey line has its bearing and distance. If your team records the angles themselves, add a Sightings column for them and map it in Tools → NARWC → Field mapping.
 
 Any template can be used on any platform, but **ask the database's data manager before sending a format or platform other than shipboard POP**.
 
@@ -28,12 +28,13 @@ In Spyhop, **Survey → Templates → Get a template from the web**, paste the f
 
 and press **Check** (or put the file from `zips/` in the templates folder and press **Select** on it). Spyhop shows what would change before you decide. The template brings:
 
-- **Dropdowns with the full NARWC lists:** species (grouped; the less common ones hidden but found by typing their name or code), behaviors, count precision, ID reliability, photos, sea state, visibility (with values in nautical miles), cloud, weather and glare. The tables store the labels; the NARWC codes go in at export.
+- **Dropdowns with the full NARWC lists:** species (grouped; the less common ones hidden but found by typing their name or code; each with a marker color, repeating through the long list), behaviors, count precision, ID reliability, photos, sea state, visibility (with values in nautical miles), cloud, weather and glare. The tables store the labels; the NARWC codes go in at export.
 - **Effort entries with their leg codes** (the Effort list's Code): Start, OFF, End and ERROR are 0 (off watch); ON and DIRECTED 1 (transit); TRANSECT 2 (survey line); CROSS-LEG 3 (cross-leg); PHOTO-ID and FOLLOW 4 (circling). The watch codes in the file (LEGTYPE and LEGSTAGE) come from these.
-- **Columns:** Cloud, Weather, the animal heading (AnHead, a bearing, with its reference in AnHRef; the export turns it into a compass point) and, for intermediate and line-transect, **Transect**, **Area** and **Stratum** on Effort (exported as LEGNO, BLOCK and STRATUM, from the Effort row in force; Area is the survey block, Stratum a part of it surveyed with its own design). Sightings also has a hidden **SST** column, an instrument reading of the water temperature: with the ship's sensor on the NMEA inputs it's filled in as each sighting is added, and exported as SURFTEMP. Show it with the table's Columns… button. If your ship's SST isn't on the network, choose Typed in for it in Settings → Inputs → Instrument columns and type it. To record SST on Effort rows too, add an instrument reading column (water temperature) to Effort in Survey → Tables.
-- **NARWC rules** (Tools → Rules), checked by Error check: no more calves than the count, and a note when the count is all calves (only calves were seen: say so in the notes); Number unknown when there's no count; sea state, visibility and cloud on watch; an unidentified species takes ID reliability Definite; a sighting with calves and adults needs the behavior Mother and calf, and Mother and calf needs the number of calves; travelling animals should have an animal heading (a warning). Vessels, gear, debris and human activities may have any ID reliability: the export writes NARWC's 9 for them.
+- **Columns:** Cloud, Weather, the animal heading (AnHead, a bearing, with its reference in AnHRef; the export turns it into a compass point) and, for intermediate and line-transect, **Transect**, **Area** and **Stratum** on Effort (exported as LEGNO, BLOCK and STRATUM, from the Effort row in force; Area is the survey block, Stratum a part of it surveyed with its own design). Sightings also has a hidden **SST** column, an instrument reading of the water temperature: with the ship's sensor on the NMEA inputs it's filled in as each sighting is added, and exported as SURFTEMP. Show it with the table's Columns… button. If your ship's SST isn't on the network, change the column to a Number column in Survey → Tables and type it. To record SST on Effort rows too, add an instrument reading column (water temperature) to Effort in Survey → Tables.
+- **NARWC rules** (Tools → Rules), checked by Error check, for the NARWC data checks: no more calves than the count, and a note when the count is all calves (only calves were seen: say so in the notes); Number unknown when there's no count; sea state, visibility and cloud on watch; an unidentified species takes ID reliability Definite; a sighting with calves and adults needs the behavior Mother and calf, and Mother and calf needs the number of calves; travelling animals should have an animal heading (a warning); line-transect: a sighting on a survey line has its bearing and distance (a warning). Vessels, gear, debris and human activities may have any ID reliability: the export writes NARWC's 9 for them.
 - **Photos:** None, Photos, Video, or Photos and video (no Cine).
-- **Settings:** the Event log tab hidden and audio recording off. Switch either on in Settings → General if your team uses them.
+- **Cues:** Blow, Body, Sub, Splash, Breach and Other.
+- **Settings:** the Event log tab hidden, audio recording off, and the distance unit guessed from the distance typed (below 5 → nautical miles, above 5 → meters). Switch either on in Settings → General if your team uses them.
 - **The NARWC export settings:** the format and the field mapping (which Spyhop column each NARWC field comes from). They make **Tools → NARWC** appear.
 
 ### 3. Set up the survey
@@ -41,7 +42,7 @@ and press **Check** (or put the file from `zips/` in the templates folder and pr
 In **Settings → General → Altitude and reticles**:
 
 - **Altitude unit:** feet or meters, the unit Alt and the default observer altitude are recorded in (fixed once a survey starts). An aircraft's ALT is exported in it, and the cover sheet's Altitude is circled to match.
-- **Default observer altitude**, and **New sightings' Alt**: the default, or (on an aircraft) the GPS altitude from the NMEA inputs.
+- **Default observer altitude** (it fills in each new sighting's and Effort row's Alt), and **New rows' Alt from**: the default, or (on an aircraft) the GPS altitude from the NMEA inputs.
 
 In **Survey → Data collection** (fixed once a survey starts):
 
@@ -65,7 +66,7 @@ Before the season, run a **practice survey**: turn on the simulator (Settings �
 - Record watch changes and condition changes as Effort rows; each one is a record in the NARWC file. Go off watch with OFF.
 - On a survey line (intermediate, line-transect): TRANSECT begins it, PHOTO-ID or FOLLOW breaks off to circle, TRANSECT again resumes, and anything else ends it.
 - Record a resight of the same animals with **Add resight**: the export makes one record of a sighting and its resights.
-- **Error check** has a **NARWC** group (with the export's checks) alongside the rules.
+- **Error check** runs the NARWC rules, and a **NARWC** group with the checks of turning the data into the format (labels with no code, leg codes, the aircraft altitude, resights that differ) while Tools → NARWC is shown.
 
 ### 7. Export
 
@@ -88,6 +89,7 @@ Checked code by code against the NARWC User's Guide v8. Left out: codes printed 
 
 ## Versions
 
+- **narwc-* 1.1** (December 2026), for Spyhop 0.84 (it needs 0.84): species marker colors; short cue names (Blow, Body, Sub, Splash, Breach, Other); Alt on Effort rows; the distance unit guessed from the distance; Effort colors as color names; line-transect: a rule that a sighting on a survey line has its bearing and distance (the export's own angle and speed warnings are gone).
 - **narwc-* 1.0** (December 2026): first version, for Spyhop 0.82 (it needs 0.82).
 
 ## How the templates are made

@@ -1,12 +1,12 @@
 name,status,code,definition,color
-Start,off,0,Survey began (the first row only).,#7a7a7a
-ON,on,1,"Observers on watch, not on a planned line.",#00a000
-TRANSECT,on,2,On watch along a planned survey line.,#1f6fd1
-CROSS-LEG,on,3,On watch on a connecting leg between survey lines.,#3aa0a0
-DIRECTED,on,1,"On watch, heading for a target area or animals.",#d97a00
-PHOTO-ID,on,4,"Off the line, working a sighting for photo-ID.",#9b30d9
-FOLLOW,on,4,"Off the line, following animals.",#c0306a
-OFF,off,0,Observers off watch.,#7a7a7a
-End,off,0,Survey ended (the last row only).,#7a7a7a
-Other,off,0,An effort value not in this list; fill in the right one after the survey.,#a0a0a0
-ERROR,off,0,A trackline break added by Error check; not drawn or counted.,#d00000
+Start,off,0,Survey began (the first row only).,gray
+ON,on,1,"Observers on watch, not on a planned line.",green
+TRANSECT,on,2,On watch along a planned survey line.,royalblue
+CROSS-LEG,on,3,On watch on a connecting leg between survey lines.,lightseagreen
+DIRECTED,on,1,"On watch, heading for a target area or animals.",darkorange
+PHOTO-ID,on,4,"Off the line, working a sighting for photo-ID.",darkorchid
+FOLLOW,on,4,"Off the line, following animals.",mediumvioletred
+OFF,off,0,Observers off watch.,gray
+End,off,0,Survey ended (the last row only).,gray
+Other,off,0,An effort value not in this list; fill in the right one after the survey.,darkgray
+ERROR,off,0,A trackline break added by Error check; not drawn or counted.,red

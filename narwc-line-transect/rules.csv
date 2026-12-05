@@ -7,3 +7,4 @@ yes,sightings,error,Species contains Unidentified,IDrel is Definite,NARWC: an un
 yes,sightings,error,Calves > 0 AND Count > [Calves],Behaviors includes Mother and calf,NARWC: a sighting with calves and adults needs the behavior Mother and calf.,include
 yes,sightings,error,Behaviors includes Mother and calf,Calves > 0,NARWC: Mother and calf needs the number of calves (Calves).,include
 yes,sightings,warning,Behaviors includes Travelling,AnHead is not blank,NARWC: travelling animals should have their heading (AnHead).,include
+yes,sightings,warning,@effort is TRANSECT,Bearing is not blank AND Distance is not blank,"NARWC: on a survey line, a sighting needs its bearing and distance (its position, angles and right-angle distance are worked out from them).",include

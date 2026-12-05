@@ -23,9 +23,10 @@ sys.path.insert(0, str(SRC))
 from spyhop import tables as T, templates  # noqa: E402
 from spyhop.config import Config  # noqa: E402
 
-VERSION = "1.0"
-MIN_SPYHOP = "0.82.0"
-NOTES = "First version."
+VERSION = "1.1"
+MIN_SPYHOP = "0.84.0"
+NOTES = ("Species marker colors; short cue names (Blow, Body, Sub, Splash, Breach, Other); Alt in Effort; the distance unit "
+         "guessed from the distance (below 5 nm, above 5 m); line-transect: a rule for the bearing and distance on a survey line.")
 _END = (" The full NARWC lists, Effort entries with their leg codes, {extra}the NARWC rules and the NARWC export settings "
         "(Tools → NARWC).")
 FORMATS = {
@@ -38,8 +39,11 @@ FORMATS = {
                       "line-transect format: density-grade surveys along planned lines with dedicated observers."
                       + _END.format(extra="Transect, Area and Stratum, ")),
 }
-COLORS = {"Start": "#7a7a7a", "ON": "#00a000", "TRANSECT": "#1f6fd1", "CROSS-LEG": "#3aa0a0", "DIRECTED": "#d97a00",
-          "PHOTO-ID": "#9b30d9", "FOLLOW": "#c0306a", "OFF": "#7a7a7a", "End": "#7a7a7a", "Other": "#a0a0a0", "ERROR": "#d00000"}
+COLORS = {"Start": "gray", "ON": "green", "TRANSECT": "royalblue", "CROSS-LEG": "lightseagreen", "DIRECTED": "darkorange",
+          "PHOTO-ID": "darkorchid", "FOLLOW": "mediumvioletred", "OFF": "gray", "End": "gray", "Other": "darkgray", "ERROR": "red"}
+# species marker colors: Spyhop's own for the species its default list has (by code), else these in turn (repeating)
+SPECIES_PALETTE = ["crimson", "royalblue", "darkorange", "seagreen", "darkviolet", "goldenrod", "deepskyblue", "sienna",
+                   "deeppink", "olivedrab", "teal", "slateblue", "tomato", "darkcyan", "orchid", "peru", "steelblue", "firebrick"]
 # the Effort list's Code is NARWC's line-transect LEGTYPE (the export works out POP's from it)
 LEG_CODE = {"off watch": "0", "transit": "1", "survey line": "2", "cross-leg": "3", "circling": "4"}
 SST = {"key": "SST", "label": "SST", "type": "float", "fill": {"instrument": "water_temp"}, "unit": "°C",
@@ -52,10 +56,25 @@ def rows(name):
         return list(csv.DictReader(fh))
 
 
+def species_colors(rs):
+    from spyhop.config import DEFAULT_LISTS
+    hdr, default = DEFAULT_LISTS["species"]
+    own = {d["code"]: d["color"] for d in (dict(zip(hdr, r)) for r in default) if d["code"] and d["color"]}
+    out, k = [], 0
+    for r in rs:
+        if r["code"] in own:
+            out.append(own[r["code"]])
+        else:
+            out.append(SPECIES_PALETTE[k % len(SPECIES_PALETTE)])
+            k += 1
+    return out
+
+
 def lists():
+    sp = rows("species")
     out = {"species": [{"name": r["label"], "code": r["code"], "definition": r["definition"], "group": r["group"],
-                        "scientific_name": r["scientific_name"], "shown": r["shown"] or "yes", "color": ""}
-                       for r in rows("species")],
+                        "scientific_name": r["scientific_name"], "shown": r["shown"] or "yes", "color": c}
+                       for r, c in zip(sp, species_colors(sp))],
            "behaviors": [{"name": r["label"], "code": r["code"], "definition": r["definition"],
                           "group": r["applies_to"] or "Any animal", "shown": "yes"} for r in rows("behaviors")]}
     for n in ("count_precision", "id_reliability", "photos", "cloud", "weather", "glare"):
@@ -83,7 +102,7 @@ def lists():
     return out          # (animal_heading.csv is kept for reference: AnHead is a bearing, coded at export)
 
 
-def rules():
+def rules(fmt):
     on = ["ON", "TRANSECT", "CROSS-LEG", "DIRECTED", "PHOTO-ID", "FOLLOW"]
     r = lambda level, tab, if_, then, msg: {"on": "yes", "table": tab, "level": level, "if": if_, "then": then,  # noqa: E731
                                            "message": "NARWC: " + msg, "resights": "include"}
@@ -105,7 +124,13 @@ def rules():
           "Mother and calf needs the number of calves (Calves)."),
         r("warning", "sightings", "Behaviors includes Travelling", "AnHead is not blank",
           "travelling animals should have their heading (AnHead)."),
-    ]
+    ] + ([
+        # line-transect: the declination angles and right-angle distance are worked out afterwards from the sighting's
+        # position (SigLat/SigLon, from Bearing and Dist) and the altitude, so on a survey line those are what's needed
+        r("warning", "sightings", "@effort is TRANSECT", "Bearing is not blank AND Distance is not blank",
+          "on a survey line, a sighting needs its bearing and distance (its position, angles and right-angle distance "
+          "are worked out from them)."),
+    ] if fmt == "line-transect" else [])
 
 
 def build(fmt: str) -> Path:
@@ -125,8 +150,9 @@ def build(fmt: str) -> Path:
             it["columns"].append(dict(SST))
         items.append(it)
     cfg.save_tables(items + [x for x in (cfg.tables or []) if not x.get("builtin")])
-    cfg.save_rules(rules())
-    cfg.save_settings({"narwc_export": {"format": fmt}, "event_log": "hide", "audio": False})
+    cfg.save_rules(rules(fmt))
+    cfg.save_settings({"narwc_export": {"format": fmt}, "event_log": "hide", "audio": False,
+                       "unit_guess": True, "unit_guess_below": 5, "unit_guess_above": 5})
     p = templates.save_template(cfg, name, "Spyhop", f"{name} {VERSION}", NOTES,
                                 ident={"name": name, "version": VERSION, "description": what}, min_spyhop=MIN_SPYHOP)
     zips = OUT / "zips"

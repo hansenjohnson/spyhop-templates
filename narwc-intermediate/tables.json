@@ -172,6 +172,11 @@
           "required": false
         },
         {
+          "key": "Altitude",
+          "label": "Alt",
+          "required": false
+        },
+        {
           "key": "Transect",
           "label": "Transect",
           "required": false
