@@ -1,0 +1,292 @@
+{
+  "tables": [
+    {
+      "key": "sightings",
+      "builtin": true,
+      "columns": [
+        {
+          "key": "SightNo",
+          "label": "SigNo",
+          "required": true
+        },
+        {
+          "key": "DateTime",
+          "label": "Time",
+          "required": true
+        },
+        {
+          "key": "Lat",
+          "label": "Lat",
+          "required": true
+        },
+        {
+          "key": "Lon",
+          "label": "Lon",
+          "required": true
+        },
+        {
+          "key": "Species",
+          "label": "Species",
+          "required": true
+        },
+        {
+          "key": "Count",
+          "label": "Num",
+          "required": true
+        },
+        {
+          "key": "Calves",
+          "label": "Calves",
+          "required": true
+        },
+        {
+          "key": "ResightOf",
+          "label": "ResNo",
+          "required": false
+        },
+        {
+          "key": "NumConf",
+          "label": "Prec",
+          "required": true
+        },
+        {
+          "key": "IDrel",
+          "label": "IDrel",
+          "required": true
+        },
+        {
+          "key": "Behaviors",
+          "label": "Behaviors",
+          "required": false
+        },
+        {
+          "key": "Cue",
+          "label": "Cue",
+          "required": false
+        },
+        {
+          "key": "Observer",
+          "label": "Obs",
+          "required": true
+        },
+        {
+          "key": "Bearing",
+          "label": "Bearing",
+          "required": false
+        },
+        {
+          "key": "BrgRef",
+          "label": "Ref",
+          "required": false
+        },
+        {
+          "key": "Distance",
+          "label": "Dist",
+          "required": false
+        },
+        {
+          "key": "DistUnit",
+          "label": "Unit",
+          "required": false
+        },
+        {
+          "key": "Altitude",
+          "label": "Alt",
+          "required": false
+        },
+        {
+          "key": "SigLat",
+          "label": "SigLat",
+          "required": true
+        },
+        {
+          "key": "SigLon",
+          "label": "SigLon",
+          "required": true
+        },
+        {
+          "key": "AnHead",
+          "label": "AnHead",
+          "required": false
+        },
+        {
+          "key": "AnHeadRef",
+          "label": "AnHRef",
+          "required": false
+        },
+        {
+          "key": "Images",
+          "label": "Photos",
+          "required": true
+        },
+        {
+          "key": "FieldID",
+          "label": "FieldID",
+          "required": false
+        },
+        {
+          "key": "Notes",
+          "label": "Notes",
+          "required": false
+        },
+        {
+          "key": "SST",
+          "label": "SST",
+          "type": "float",
+          "hidden_by_default": true,
+          "help": "Sea surface temperature from the ship's sensor when the sighting was added (blank without one).",
+          "unit": "°C",
+          "fill": {
+            "instrument": "water_temp"
+          }
+        }
+      ]
+    },
+    {
+      "key": "effort",
+      "builtin": true,
+      "columns": [
+        {
+          "key": "DateTime",
+          "label": "Time",
+          "required": true
+        },
+        {
+          "key": "Lat",
+          "label": "Lat",
+          "required": true
+        },
+        {
+          "key": "Lon",
+          "label": "Lon",
+          "required": true
+        },
+        {
+          "key": "Effort",
+          "label": "Effort",
+          "required": true
+        },
+        {
+          "key": "Segment",
+          "label": "Seg",
+          "required": false
+        },
+        {
+          "key": "Transect",
+          "label": "Transect",
+          "required": false
+        },
+        {
+          "key": "Area",
+          "label": "Area",
+          "required": false
+        },
+        {
+          "key": "Stratum",
+          "label": "Stratum",
+          "required": false
+        },
+        {
+          "key": "Visibility",
+          "label": "Vis",
+          "required": true
+        },
+        {
+          "key": "SeaState",
+          "label": "SeaSt",
+          "required": true
+        },
+        {
+          "key": "Cloud",
+          "label": "Cloud",
+          "required": true
+        },
+        {
+          "key": "Weather",
+          "label": "Weather",
+          "required": true
+        },
+        {
+          "key": "Glare",
+          "label": "Glare",
+          "required": true
+        },
+        {
+          "key": "GlareStart",
+          "label": "Gstart",
+          "required": false
+        },
+        {
+          "key": "GlareEnd",
+          "label": "Gend",
+          "required": false
+        },
+        {
+          "key": "GlareRef",
+          "label": "Gref",
+          "required": false
+        },
+        {
+          "key": "Port",
+          "label": "Port",
+          "required": true,
+          "position": true
+        },
+        {
+          "key": "Recorder",
+          "label": "Recorder",
+          "required": true,
+          "position": true
+        },
+        {
+          "key": "Starboard",
+          "label": "Stbd",
+          "required": true,
+          "position": true
+        },
+        {
+          "key": "Notes",
+          "label": "Notes",
+          "required": false
+        }
+      ]
+    },
+    {
+      "key": "other_events",
+      "label": "Events",
+      "file": "other_events",
+      "number": {
+        "column": "EventNo",
+        "prefix": "E"
+      },
+      "event": {
+        "column": "EventType"
+      },
+      "per_parent": "",
+      "standard": {
+        "time": true,
+        "position": true,
+        "notes": true,
+        "heading": true,
+        "position_hidden": false
+      },
+      "columns": [
+        {
+          "key": "EventType",
+          "label": "Event",
+          "type": "choice",
+          "required": true,
+          "help": "What happened (Survey → Dropdowns → Event types).",
+          "list": "event_types"
+        },
+        {
+          "key": "ID",
+          "label": "ID",
+          "type": "text",
+          "skip": true,
+          "help": "An ID for it if it has one: a tag, a station, a sample…"
+        }
+      ]
+    }
+  ]
+}

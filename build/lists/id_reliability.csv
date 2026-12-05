@@ -1,0 +1,5 @@
+label,code,definition
+Possible,1,Unsure of the identification.
+Probable,2,Fairly sure of the identification.
+Definite,3,Sure of the identification.
+Not recorded,9,"Not recorded. Use this for vessels, gear, debris and other human activity."

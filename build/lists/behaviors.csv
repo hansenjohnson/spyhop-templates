@@ -1,0 +1,87 @@
+label,code,definition,applies_to
+"Dead, floating",00,Carcass floating in the water.,
+"Dead, stranded",01,Carcass on the shore.,
+Dead in fishing gear,02,"Found dead in nets, lines or other gear.",
+Killed by whalers,03,Taken in a whale hunt.,
+"Live stranding, rescued",04,Stranded alive and helped back to sea.,
+Visible injury,05,"A wound, scar or other injury can be seen.",
+Swimming fast,06,Swimming faster than about 10 kn.,
+Swimming at moderate speed,07,Swimming at about 1-10 kn.,
+Swimming slowly,08,Swimming slower than about 1 kn.,
+Speed change,09,A clear change in swimming speed.,
+Reacting to our vessel,10,Behavior apparently affected by the survey platform.,
+Porpoising,11,Leaping clear of the water while travelling.,
+Bow-riding,12,Riding the bow wave of a vessel.,
+Breaching,13,"Leaping clear of the water. For whales, sharks and sunfish; use Aerial display for dolphins.",Not dolphins
+Aerial display,14,"Leaps, spins or flips by dolphins.",Dolphins
+Rolling or belly-up,15,Upside down or rolling at the surface.,
+Lying on side,16,Lying on its side at the surface.,
+At the surface,17,Seen at the surface.,
+Below the surface,18,Seen under water.,
+Flipper slapping,19,Raising or slapping a flipper.,
+Tail slapping,20,Lobtailing or tail slashing by whales; tail slaps by dolphins.,
+Spyhopping,21,Head raised vertically out of the water.,
+Resting at the surface,22,Motionless at the surface (logging).,
+"Dive, no fluke-up",23,Whale dived without raising its flukes.,Whales
+"Dive, fluke-up",24,Whale dived with flukes raised.,Whales
+Visible blow,25,Blow mist could be seen.,
+"Blow, no mist seen",26,"Blow heard or surfacing seen, but no mist visible.",
+Dive times recorded,28,Surfacing and dive intervals were timed.,
+In our wake,30,Swimming in the vessel's wake.,
+Travelling,34,Steady movement in one direction.,
+Circling,35,Moving in a circle.,
+Direction change,36,A clear change in direction of travel.,
+Defecating,37,Feces seen.,
+Near fishing gear or vessels,38,Within about half a mile of fishing gear or fishing vessels.,
+Mother and calf,40,A mother with young.,
+Possible calving,41,Apparently giving birth.,
+Possible nursing,42,Calf apparently suckling.,
+Penis seen,43,Penis visible.,
+Body contact,44,"Touching another animal, other than belly to belly.",
+Riding a whale's bow wave,45,Riding the pressure wave of a large whale.,
+With seaweed,50,Associated with seaweed or Sargassum.,
+With other cetaceans,51,Associated with other cetaceans.,
+With seals,52,Associated with pinnipeds.,
+With birds,53,Associated with birds.,
+Feeding,54,Apparently feeding.,
+Feeding on catch or bycatch,55,"Feeding on fishery catch, discards or bycatch.",
+Flying,56,Bird in flight.,Birds
+On the water,57,Bird sitting on the water.,Birds
+Bubbles,58,"Bubbles seen (bubble net, bubble cloud or other).",
+With small fish,59,Associated with small fish.,
+With large fish,60,Associated with large fish.,
+With squid,61,Associated with squid.,
+With jellyfish,62,Associated with jellyfish.,
+With zooplankton,63,Associated with visible zooplankton.,
+Shark scavenging,64,A shark feeding on a carcass; code it on both the shark and the carcass.,
+Sub-groups,65,The group is split into distinct sub-groups.,
+Belly to belly,67,Belly-to-belly contact.,
+Resting below the surface,68,Motionless under water.,
+Diving (turtle),69,Turtle diving.,Turtles
+On the beach (turtle),70,"Turtle on a beach, nesting or otherwise.",Turtles
+Fishing,71,Vessel fishing or trawling.,Fishing vessels
+Hauling or setting gear,72,Vessel hauling or setting fishing gear.,Fishing vessels
+Patrolling a security zone,73,Vessel patrolling a construction security zone.,Vessels
+Pile driving,74,Construction ship or barge driving piles.,Construction vessels
+Hauled out on ice,75,Seal hauled out on ice.,Seals
+Hauled out on a beach,76,Seal hauled out on a beach.,Seals
+Hauled out on rocks,77,Seal hauled out on rocks.,Seals
+Milling,78,Moving in varied directions without travelling.,
+At a physical feature,79,"Associated with a physical feature (front, bank, ledge or similar).",
+Sounds heard,80,Sounds heard in air.,
+Sounds recorded,81,Underwater sounds recorded.,
+Avoiding oil,82,Apparently avoiding oil.,
+Attracted to oil,83,Apparently attracted to oil.,
+In contact with oil,84,Touching or in oil.,
+Ignoring oil,85,Near oil but apparently unaffected by it.,
+Group heading change,86,The group changed its heading.,
+Group structure change,87,The group's make-up or spacing changed.,
+Biopsied,88,Biopsy dart taken.,
+Tagged,89,A tag of any type was attached.,
+Surface-active group,90,A surface-active group (right whales).,Right whales
+Thrashing,91,Violent thrashing.,
+Entangled,92,Tangled in fishing gear or line.,
+Unusual behavior,93,Abnormal behavior; describe it in the notes.,
+Other behavior,94,A behavior with no code; describe it in the notes.,
+Mud on animal,97,Mud visible on the animal.,
+Struck by a vessel,98,Hit by a vessel.,

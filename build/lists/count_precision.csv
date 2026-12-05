@@ -1,0 +1,13 @@
+label,code,definition
+Exact,00,The count is exact (±0).
+±1,01,Within 1 of the true number.
+±2,02,Within 2.
+±5,03,Within 5.
+±10,04,Within 10.
+±25,05,Within 25.
+±50,06,Within 50.
+±100,07,Within 100.
+±1000,08,Within 1000.
+At least,09,The count is a minimum; there were at least this many (group counts).
+Estimated,10,An estimate with no stated precision.
+Unknown,11,The number couldn't be judged.

@@ -1,0 +1,7 @@
+name,code,definition
+Clear,1,Less than 10% cloud cover.
+Scattered,2,10-50% cloud cover.
+Broken,3,50-90% cloud cover.
+Overcast,4,More than 90% cloud cover.
+Obscured,9,"Sky can't be seen or judged (fog, darkness)."
+Not recorded,0,Cloud cover wasn't recorded.

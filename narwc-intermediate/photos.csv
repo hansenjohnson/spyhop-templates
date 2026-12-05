@@ -1,0 +1,5 @@
+name,code,definition
+None,1,No photos or video taken.
+Photos,2,Still photos (digital or film).
+Video,4,Video (tape or digital).
+Photos and video,5,Both photos and video.

@@ -1,0 +1,12 @@
+label,definition,narwc_leg
+Start,Survey began (the first row only).,off watch
+ON,"Observers on watch, not on a planned line.",transit
+TRANSECT,On watch along a planned survey line.,survey line
+CROSS-LEG,On watch on a connecting leg between survey lines.,cross-leg
+DIRECTED,"On watch, heading for a target area or animals.",transit
+PHOTO-ID,"Off the line, working a sighting for photo-ID.",circling
+FOLLOW,"Off the line, following animals.",circling
+OFF,Observers off watch.,off watch
+End,Survey ended (the last row only).,off watch
+Other,An effort value not in this list; fill in the right one after the survey.,off watch
+ERROR,A trackline break added by Error check; not drawn or counted.,off watch

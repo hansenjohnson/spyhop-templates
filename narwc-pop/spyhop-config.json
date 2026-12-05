@@ -1,0 +1,215 @@
+{
+  "spyhop_template": 3,
+  "min_spyhop": "0.82.0",
+  "made_with": "0.82.0",
+  "includes": [],
+  "identity": {
+    "name": "narwc-pop",
+    "version": "1.0",
+    "description": "For data submitted to the NARWC Sightings and Effort database in its POP (platforms of opportunity) format: opportunistic and directed surveys from ships or aircraft, on or off watch. The full NARWC lists, Effort entries with their leg codes, the NARWC rules and the NARWC export settings (Tools → NARWC)."
+  },
+  "history": [
+    {
+      "date": "2026-12-05",
+      "by": "Spyhop",
+      "changed": "narwc-pop 1.0",
+      "notes": "First version."
+    }
+  ],
+  "settings": {
+    "latlon_format": "DDM",
+    "timezone": "local",
+    "bearing_reference": "M",
+    "distance_unit": "nm",
+    "map_distance_unit": "nm",
+    "unit_guess": false,
+    "unit_guess_below": 5,
+    "unit_guess_small": "nm",
+    "unit_guess_above": 10,
+    "unit_guess_large": "m",
+    "mag_variation": "auto",
+    "tracking_interval": 1,
+    "altitude_unit": "ft",
+    "all_species": false,
+    "link_resights": false,
+    "reminders": [
+      {
+        "id": "weather",
+        "name": "Weather",
+        "every": 30,
+        "sync": false,
+        "when": "survey",
+        "on": true,
+        "bar": false
+      }
+    ],
+    "voice_mode": "press",
+    "voice_quiet_s": 4,
+    "voice_preroll_s": 1.5,
+    "voice_max_s": 120,
+    "voice_format": "wav16",
+    "voice_beeps": true,
+    "voice_backup": false,
+    "voice_backup_format": "flac16",
+    "voice_scripts": null,
+    "voice_unsure": "guess",
+    "voice_words": "",
+    "voice_highpass": true,
+    "reminder_sound": true,
+    "battery_warn": true,
+    "battery_warn_pct": 20,
+    "battery_warn_unplug": true,
+    "keep_awake": "survey",
+    "keep_screen_on": false,
+    "nmea_log_enabled": false,
+    "nmea_log_timestamps": true,
+    "altitude_column": "auto",
+    "observer_altitude": "",
+    "altitude_source": "setting",
+    "segment_column": "show",
+    "event_log": "hide",
+    "audio": false,
+    "qc_auto_minutes": 0,
+    "tracker_stale_min": 30,
+    "nav_arrival_nm": 0.1,
+    "nav_auto_advance": true,
+    "nav_average_s": 10,
+    "nav_eta_mode": "measured",
+    "nav_eta_speed_kn": 10,
+    "nav_show_box": true,
+    "narwc_export": {
+      "format": "pop",
+      "fix_interval": 30,
+      "offwatch": "0",
+      "mapping": {}
+    }
+  },
+  "nmea_inputs": [
+    {
+      "name": "UDP port 10110",
+      "type": "udp",
+      "port": 10110
+    }
+  ],
+  "map_feeds": [],
+  "map_display": {
+    "marker_radius": "8",
+    "label_size": "12",
+    "track_width": "3",
+    "track_off_width": "1.5",
+    "track_on_style": "solid",
+    "track_off_style": "solid",
+    "grid_font_size": "13",
+    "ui_font_size": "13",
+    "status_font_size": "13",
+    "tab_font_size": "15",
+    "sightings_marker_shape": "Diamond",
+    "sightings_marker_color": "darkorange",
+    "events_marker_shape": "Square",
+    "events_marker_color": "royalblue",
+    "marks_marker_shape": "Circle",
+    "marks_marker_color": "purple",
+    "vessel_color": "#d00000",
+    "use_species_colors": "1",
+    "heading_vector": "1",
+    "heading_vector_min": "6",
+    "sighting_lines": "1",
+    "sighting_lines_style": "dashed",
+    "sighting_lines_width": "1.5",
+    "fieldid_lines_style": "dotted",
+    "fieldid_lines_width": "2.5",
+    "resight_lines_style": "dotted",
+    "resight_lines_width": "2.5",
+    "focus_selected": "1",
+    "fieldid_lines": "0",
+    "sightings_row_colors": "resights",
+    "resight_dive_behaviors": "Fluke-up dive|Fluke-down dive",
+    "resight_surface_behavior": "First surfacing",
+    "resight_order": "time",
+    "resight_lines": "1",
+    "resight_marker_shape": "same",
+    "resight_marker_fill": "hollow",
+    "resight_marker_size": "70",
+    "resight_labels": "0",
+    "show_track_on": "1",
+    "show_track_off": "1",
+    "show_track_errors": "0",
+    "label_survey_start": "1",
+    "label_survey_end": "1",
+    "fade_enabled": "0",
+    "fade_min": "30",
+    "overlay_colors": "{}"
+  },
+  "reports": {
+    "blue_whales.json": {
+      "name": "Blue whales",
+      "table": "sightings",
+      "codes": [
+        "BLWH"
+      ],
+      "columns": [
+        "time",
+        "position",
+        "Count",
+        "Calves",
+        "Notes"
+      ],
+      "on_effort": false,
+      "time_from": "",
+      "time_to": "",
+      "rules": []
+    },
+    "dead_birds.json": {
+      "name": "Dead birds",
+      "table": "sightings",
+      "codes": [
+        "UNBI"
+      ],
+      "columns": [
+        "time",
+        "position",
+        "Notes"
+      ],
+      "on_effort": false,
+      "time_from": "",
+      "time_to": "",
+      "rules": []
+    },
+    "gear.json": {
+      "name": "Gear",
+      "table": "sightings",
+      "codes": [
+        "FG-U",
+        "DE-G"
+      ],
+      "columns": [
+        "time",
+        "Species",
+        "position",
+        "Notes"
+      ],
+      "on_effort": false,
+      "time_from": "",
+      "time_to": "",
+      "rules": []
+    },
+    "right_whales.json": {
+      "name": "Right whales",
+      "table": "sightings",
+      "codes": [
+        "RIWH"
+      ],
+      "columns": [
+        "time",
+        "position",
+        "Count",
+        "Calves",
+        "Notes"
+      ],
+      "on_effort": false,
+      "time_from": "",
+      "time_to": "",
+      "rules": []
+    }
+  }
+}

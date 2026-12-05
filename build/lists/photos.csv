@@ -1,0 +1,6 @@
+label,code,definition
+None,1,No photos or video taken.
+Stills,2,Still photos (film or digital).
+Cine,3,Cine film.
+Video,4,Video (tape or digital).
+More than one type,5,"Two or more of stills, cine and video."

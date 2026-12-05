@@ -1,0 +1,5 @@
+name,code,definition
+None,0,No glare.
+Slight,1,Some glare; searching is little affected.
+Moderate,2,Glare that makes searching harder. Also use for the even gray sheen under overcast that stops you seeing into the water.
+Severe,3,Glare that makes it very hard to see animals on that side.

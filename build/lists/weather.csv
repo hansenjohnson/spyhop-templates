@@ -1,0 +1,13 @@
+label,code,definition
+Clear,C,"No precipitation, fog or haze."
+Haze,H,Haze.
+Patchy fog,P,Fog in patches.
+Fog,F,Fog.
+Gray,G,"Dark, heavy overcast with no precipitation."
+Drizzle,D,Drizzle.
+Light rain,L,Light rain or passing showers.
+Rain,R,Rain.
+Rain and fog,B,Rain or other precipitation together with fog.
+Snow,S,Snow.
+Thunderstorm,T,Thunderstorms or squalls.
+Not recorded,X,Weather wasn't recorded.

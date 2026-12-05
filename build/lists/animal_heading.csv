@@ -1,0 +1,22 @@
+label,code,definition,applies_to
+N,00,Heading N (349-011°).,animals and vessels
+NNE,01,Heading NNE (012-033°).,animals and vessels
+NE,02,Heading NE (034-056°).,animals and vessels
+ENE,03,Heading ENE (057-078°).,animals and vessels
+E,04,Heading E (079-101°).,animals and vessels
+ESE,05,Heading ESE (102-123°).,animals and vessels
+SE,06,Heading SE (124-146°).,animals and vessels
+SSE,07,Heading SSE (147-168°).,animals and vessels
+S,08,Heading S (169-191°).,animals and vessels
+SSW,09,Heading SSW (192-213°).,animals and vessels
+SW,10,Heading SW (214-236°).,animals and vessels
+WSW,11,Heading WSW (237-258°).,animals and vessels
+W,12,Heading W (259-281°).,animals and vessels
+WNW,13,Heading WNW (282-303°).,animals and vessels
+NW,14,Heading NW (304-326°).,animals and vessels
+NNW,15,Heading NNW (327-348°).,animals and vessels
+Circling,16,Moving in a circle.,animals and vessels
+Various,17,Group members heading in different directions.,animals and vessels
+"Underway, course unknown",20,"Vessel moving, course not known or not relevant.",vessels
+Stationary,21,Vessel stopped but not anchored.,vessels
+Anchored,22,"Vessel anchored, including a construction vessel on jack-up legs.",vessels
