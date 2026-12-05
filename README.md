@@ -88,8 +88,7 @@ Checked code by code against the NARWC User's Guide v8. Left out: codes printed 
 
 ## Versions
 
-- **narwc-* 1.1** (December 2026), for Spyhop 0.84 (it needs 0.84): species marker colors; short cue names (Blow, Body, Sub, Splash, Breach, Other); Alt on Effort rows; the distance unit guessed from the distance; Effort colors as color names; line-transect: a rule that a sighting on a survey line has its bearing and distance (the export's own angle and speed warnings are gone).
-- **narwc-* 1.0** (December 2026): first version, for Spyhop 0.82 (it needs 0.82).
+narwc-pop, narwc-intermediate and narwc-line-transect are at **1.1** (they need Spyhop 0.84). What changed in each version is in [CHANGELOG.md](CHANGELOG.md).
 
 ## How the templates are made
 

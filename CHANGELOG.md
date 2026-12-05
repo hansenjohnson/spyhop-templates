@@ -1,0 +1,25 @@
+# Changelog
+
+The templates in this repository, newest first. Each entry says which Spyhop the templates need; Spyhop asks a
+computer with an older Spyhop to update before using them. Spyhop's **Survey → Templates → Official templates** lists
+the templates from `index.json` and marks the ones newer than a computer's copy.
+
+## 2026-12-05 — narwc-pop, narwc-intermediate, narwc-line-transect 1.1 (need Spyhop 0.84)
+
+- **Species marker colors** for the whole NARWC list: Spyhop's own colors for the species in its default list (right
+  whale red, humpback dark orange…), and a palette of 18 colors in turn for the others.
+- **Cues** with short names: Blow, Body, Sub, Splash, Breach and Other (their definitions are unchanged).
+- **Alt on Effort rows** (Spyhop 0.84), filled from the default observer altitude: an aircraft's ALT on Effort and
+  track records comes from it.
+- **The distance unit is guessed** from the distance typed: below 5 → nautical miles, above 5 → meters.
+- **Effort colors** are color names (green, royalblue…), so Spyhop's color chooser shows them.
+- **Line-transect:** a rule that a sighting on a survey line (Effort TRANSECT) has its bearing and distance, from which
+  its position, declination angles and right-angle distance are worked out. The NARWC export's own angle and speed
+  warnings are gone (Spyhop 0.84): the data checks are the templates' rules.
+- `index.json`, listing the templates for Spyhop's Official templates (from Spyhop 0.85).
+- This changelog.
+
+## 2026-12-04 — narwc-pop, narwc-intermediate, narwc-line-transect 1.0 (need Spyhop 0.82)
+
+- First version: the full NARWC lists (from the NARWC User's Guide v8), Effort entries with their leg codes, the NARWC
+  rules and the NARWC export settings, for the POP, intermediate and line-transect formats.

@@ -40,3 +40,5 @@ is the oldest Spyhop that can use them (raise it when the templates use somethin
 `lists/` holds the lists as reviewed (see `lists/README.md`; its table of columns describes the first draft: the
 `aphia_id` column is no longer used). Codes are added between guide versions, so check them with the database's
 data manager before each season, edit the CSVs, rebuild, and give the templates a new `VERSION` and `NOTES`.
+
+When you release new versions: raise `VERSION` (and `MIN_SPYHOP` if they need a newer Spyhop), write `NOTES`, rebuild, add an entry at the top of `CHANGELOG.md`, and push the template folders, `zips/` and `index.json` together.
