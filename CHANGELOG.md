@@ -4,6 +4,11 @@ The templates in this repository, newest first. Each entry says which Spyhop the
 computer with an older Spyhop to update before using them. Spyhop's **Survey → Templates → Official templates** lists
 the templates from `index.json` and marks the ones newer than a computer's copy.
 
+## 2026-12-08 — narwc 2.2 (needs Spyhop 0.90)
+
+- Effort rows are numbered **EffNo** (Spyhop 0.90; it replaces the effort segment, Seg), and the Events table's number
+  has no prefix (E1 → 1).
+
 ## 2026-12-08 — narwc 2.1 (needs Spyhop 0.89)
 
 - **Resight combining rules** (Spyhop 0.89's Tools → Resights → Combining resights) in the template: the most reliable

@@ -1,19 +1,19 @@
 {
   "spyhop_template": 3,
-  "min_spyhop": "0.89.0",
-  "made_with": "0.89.0",
+  "min_spyhop": "0.90.0",
+  "made_with": "0.90.0",
   "includes": [],
   "identity": {
     "name": "narwc",
-    "version": "2.1",
+    "version": "2.2",
     "description": "For data submitted to the NARWC Sightings and Effort database, in any of its three formats: POP (platforms of opportunity), intermediate (survey lines with break-offs) or line-transect (density-grade surveys with distances). Tools → NARWC suggests the format from the survey's data (survey lines, and bearings and distances on them) when you export. The full NARWC lists, Effort entries with their leg codes, Transect, Area and Stratum, the NARWC rules and the NARWC export settings."
   },
   "history": [
     {
       "date": "2026-12-08",
       "by": "Spyhop",
-      "changed": "narwc 2.1",
-      "notes": "For Spyhop 0.89: the resight combining rules (Tools → Resights → Combining resights; the export's choices sighting by sighting are gone), the Crew list (was observers), Shown for events, crew and reticles, and PlatformLat/PlatformLon. Behaviors with no NARWC code are left out at export, without a warning."
+      "changed": "narwc 2.2",
+      "notes": "For Spyhop 0.90: Effort rows numbered EffNo (no effort segment) and no number prefix for event tables. 2.1: the resight combining rules, the Crew list, Shown for events, crew and reticles, PlatformLat/PlatformLon."
     }
   ],
   "settings": {
@@ -73,7 +73,6 @@
     "nmea_log_timestamps": true,
     "observer_altitude": "",
     "altitude_source": "setting",
-    "segment_column": "show",
     "event_log": "hide",
     "audio": false,
     "entry_tab": false,

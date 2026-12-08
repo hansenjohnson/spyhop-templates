@@ -24,12 +24,11 @@ sys.path.insert(0, str(SRC))
 from spyhop import tables as T, templates  # noqa: E402
 from spyhop.config import Config  # noqa: E402
 
-VERSION = "2.1"
-MIN_SPYHOP = "0.89.0"
+VERSION = "2.2"
+MIN_SPYHOP = "0.90.0"
 NAME = "narwc"
-NOTES = ("For Spyhop 0.89: the resight combining rules (Tools → Resights → Combining resights; the export's choices "
-         "sighting by sighting are gone), the Crew list (was observers), Shown for events, crew and reticles, and "
-         "PlatformLat/PlatformLon. Behaviors with no NARWC code are left out at export, without a warning.")
+NOTES = ("For Spyhop 0.90: Effort rows numbered EffNo (no effort segment) and no number prefix for event tables. "
+         "2.1: the resight combining rules, the Crew list, Shown for events, crew and reticles, PlatformLat/PlatformLon.")
 DESCRIPTION = ("For data submitted to the NARWC Sightings and Effort database, in any of its three formats: POP (platforms "
                "of opportunity), intermediate (survey lines with break-offs) or line-transect (density-grade surveys with "
                "distances). Tools → NARWC suggests the format from the survey's data (survey lines, and bearings and "

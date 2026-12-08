@@ -147,6 +147,11 @@
       "builtin": true,
       "columns": [
         {
+          "key": "EffNo",
+          "label": "EffNo",
+          "required": true
+        },
+        {
           "key": "DateTime",
           "label": "Time",
           "required": true
@@ -165,11 +170,6 @@
           "key": "Effort",
           "label": "Effort",
           "required": true
-        },
-        {
-          "key": "Segment",
-          "label": "Seg",
-          "required": false
         },
         {
           "key": "Altitude",
@@ -261,8 +261,7 @@
       "label": "Events",
       "file": "other_events",
       "number": {
-        "column": "EventNo",
-        "prefix": "E"
+        "column": "EventNo"
       },
       "event": {
         "column": "EventType"

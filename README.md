@@ -4,7 +4,7 @@ Templates for [Spyhop](https://github.com/hansenjohnson/spyhop). Each folder is 
 
 | Folder | Template | What it's for |
 |---|---|---|
-| `narwc/` | narwc 2.1 | NARWC Sightings and Effort database, all three formats (POP, intermediate, line-transect) |
+| `narwc/` | narwc 2.2 | NARWC Sightings and Effort database, all three formats (POP, intermediate, line-transect) |
 
 ## Collecting data for NARWC
 
@@ -88,7 +88,7 @@ Checked code by code against the NARWC User's Guide v8. Left out: codes printed 
 
 ## Versions
 
-narwc is at **2.1** (it needs Spyhop 0.89). Up to 1.1 there were three templates, narwc-pop, narwc-intermediate and narwc-line-transect, one per format. What changed in each version is in [CHANGELOG.md](CHANGELOG.md).
+narwc is at **2.2** (it needs Spyhop 0.90). Up to 1.1 there were three templates, narwc-pop, narwc-intermediate and narwc-line-transect, one per format. What changed in each version is in [CHANGELOG.md](CHANGELOG.md).
 
 ## How the template is made
 
