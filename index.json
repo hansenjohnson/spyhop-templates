@@ -3,9 +3,9 @@
   "templates": [
     {
       "name": "narwc",
-      "version": "2.0",
+      "version": "2.1",
       "description": "For data submitted to the NARWC Sightings and Effort database, in any of its three formats: POP (platforms of opportunity), intermediate (survey lines with break-offs) or line-transect (density-grade surveys with distances). Tools → NARWC suggests the format from the survey's data (survey lines, and bearings and distances on them) when you export. The full NARWC lists, Effort entries with their leg codes, Transect, Area and Stratum, the NARWC rules and the NARWC export settings.",
-      "min_spyhop": "0.88.0",
+      "min_spyhop": "0.89.0",
       "file": "zips/narwc.spyhop-template.zip",
       "folder": "narwc/"
     }

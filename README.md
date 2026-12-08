@@ -4,7 +4,7 @@ Templates for [Spyhop](https://github.com/hansenjohnson/spyhop). Each folder is 
 
 | Folder | Template | What it's for |
 |---|---|---|
-| `narwc/` | narwc 2.0 | NARWC Sightings and Effort database, all three formats (POP, intermediate, line-transect) |
+| `narwc/` | narwc 2.1 | NARWC Sightings and Effort database, all three formats (POP, intermediate, line-transect) |
 
 ## Collecting data for NARWC
 
@@ -65,7 +65,7 @@ Before the season, run a **practice survey**: turn on the simulator (Settings �
 - Record watch changes and condition changes as Effort rows; each one is a record in the NARWC file. Go off watch with OFF.
 - On a survey line (intermediate, line-transect): TRANSECT begins it, PHOTO-ID or FOLLOW breaks off to circle, TRANSECT again resumes, and anything else ends it.
 - Record a resight of the same animals with **Add resight**: the export makes one record of a sighting and its resights.
-- **Error check** runs the NARWC rules, Spyhop's own checks (including Entries without a code: a chosen entry whose list gives it no code, such as Other), and a **NARWC** group with the checks of turning the data into the format (the aircraft altitude, headings, sightings at a watch change, more than 15 behaviors, resights that differ) while Tools → NARWC is shown.
+- **Error check** runs the NARWC rules, Spyhop's own checks (including Entries without a code: a one-choice entry whose list gives it no code, such as Species Other), and a **NARWC** group with the checks of turning the data into the format (the aircraft altitude, headings, sightings at a watch change, more than 15 behaviors) while Tools → NARWC is shown.
 
 ### 7. Export
 
@@ -74,7 +74,7 @@ Before the season, run a **practice survey**: turn on the simulator (Settings �
 - `<survey>_narwc_<format>.csv`: the NARWC file, with the guide's variable names in its order, then NOTES (each row's own notes). Track fixes every 30 s (the first in each 30-second block of the clock), every Effort row and every sighting; times UTC, positions in decimal degrees, headings true. SURFTEMP is only on records with their own water-temperature reading, never carried forward.
 - `narwc_report.html` and `.txt`: the format and why it was used, the Spyhop version and template, what was converted, values with no code, how each resight group was combined, the check's findings, and the details the cover sheet asks for.
 
-**Combined values:** where a sighting and its resights differ, the export takes the species with the most reliable ID (the latest on a tie), the largest count and its precision, the most calves, all the behaviors and the highest photos code, and its NOTES say "[Combined with N resights.]" followed by the resights' notes. To choose another value, use **Tools → Resights → Combined values**; the choice is kept with the survey, and the sightings aren't changed.
+**Resights:** a sighting and its resights are one record. Which row each value comes from is set once for the template, in **Tools → Resights → Combining resights**: by default the species with the most reliable ID (the latest on a tie), the most precise count and its precision (the largest count on a tie), with that count's time and position, the most calves, all the behaviors and the highest photos code; the record's NOTES say "[Combined with N resights.]" followed by the resights' notes. The same tab lists what the rules give for each sighting with resights. Behaviors with no NARWC code (your team's own) are left out of the file and listed in the report.
 
 The same export from a terminal: `python -m spyhop.narwc <survey folder> [--format pop|intermediate|line-transect] [--check]` (without `--format`, the format the data suggest).
 
@@ -88,7 +88,7 @@ Checked code by code against the NARWC User's Guide v8. Left out: codes printed 
 
 ## Versions
 
-narwc is at **2.0** (it needs Spyhop 0.88). Up to 1.1 there were three templates, narwc-pop, narwc-intermediate and narwc-line-transect, one per format. What changed in each version is in [CHANGELOG.md](CHANGELOG.md).
+narwc is at **2.1** (it needs Spyhop 0.89). Up to 1.1 there were three templates, narwc-pop, narwc-intermediate and narwc-line-transect, one per format. What changed in each version is in [CHANGELOG.md](CHANGELOG.md).
 
 ## How the template is made
 

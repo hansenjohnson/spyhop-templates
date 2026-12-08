@@ -24,12 +24,12 @@ sys.path.insert(0, str(SRC))
 from spyhop import tables as T, templates  # noqa: E402
 from spyhop.config import Config  # noqa: E402
 
-VERSION = "2.0"
-MIN_SPYHOP = "0.88.0"
+VERSION = "2.1"
+MIN_SPYHOP = "0.89.0"
 NAME = "narwc"
-NOTES = ("One template for the three NARWC formats (was narwc-pop, narwc-intermediate and narwc-line-transect): Spyhop "
-         "suggests the format at export from the survey's data. Transect, Area and Stratum on (blank allowed); the "
-         "survey-line rule is a note; yes/no columns hold yes or no.")
+NOTES = ("For Spyhop 0.89: the resight combining rules (Tools → Resights → Combining resights; the export's choices "
+         "sighting by sighting are gone), the Crew list (was observers), Shown for events, crew and reticles, and "
+         "PlatformLat/PlatformLon. Behaviors with no NARWC code are left out at export, without a warning.")
 DESCRIPTION = ("For data submitted to the NARWC Sightings and Effort database, in any of its three formats: POP (platforms "
                "of opportunity), intermediate (survey lines with break-offs) or line-transect (density-grade surveys with "
                "distances). Tools → NARWC suggests the format from the survey's data (survey lines, and bearings and "
@@ -147,7 +147,8 @@ def build() -> Path:
         items.append(it)
     cfg.save_tables(items + [x for x in (cfg.tables or []) if not x.get("builtin")])
     cfg.save_rules(rules())
-    cfg.save_settings({"narwc_export": {"format": "auto"}, "event_log": "hide", "audio": False,
+    from spyhop.combine import DEFAULT as COMBINE
+    cfg.save_settings({"narwc_export": {"format": "auto"}, "resight_combine": dict(COMBINE), "event_log": "hide", "audio": False,
                        "unit_guess": True, "unit_guess_below": 5, "unit_guess_above": 5})
     p = templates.save_template(cfg, name, "Spyhop", f"{name} {VERSION}", NOTES,
                                 ident={"name": name, "version": VERSION, "description": DESCRIPTION}, min_spyhop=MIN_SPYHOP)

@@ -4,6 +4,14 @@ The templates in this repository, newest first. Each entry says which Spyhop the
 computer with an older Spyhop to update before using them. Spyhop's **Survey → Templates → Official templates** lists
 the templates from `index.json` and marks the ones newer than a computer's copy.
 
+## 2026-12-08 — narwc 2.1 (needs Spyhop 0.89)
+
+- **Resight combining rules** (Spyhop 0.89's Tools → Resights → Combining resights) in the template: the most reliable
+  species, the most precise count with its time and position, the most calves, all behaviors, the highest photos code.
+  They replace the export's choices sighting by sighting.
+- **Crew** (`crew.csv`, was `observers.csv`), and a Shown column for events, crew and reticles.
+- Behaviors with no NARWC code are left out of the file (listed in the report), with no warning.
+
 ## 2026-12-08 — narwc 2.0 (needs Spyhop 0.88)
 
 - **One template for the three NARWC formats**, replacing narwc-pop, narwc-intermediate and narwc-line-transect (they

@@ -1,19 +1,19 @@
 {
   "spyhop_template": 3,
-  "min_spyhop": "0.88.0",
-  "made_with": "0.88.0",
+  "min_spyhop": "0.89.0",
+  "made_with": "0.89.0",
   "includes": [],
   "identity": {
     "name": "narwc",
-    "version": "2.0",
+    "version": "2.1",
     "description": "For data submitted to the NARWC Sightings and Effort database, in any of its three formats: POP (platforms of opportunity), intermediate (survey lines with break-offs) or line-transect (density-grade surveys with distances). Tools → NARWC suggests the format from the survey's data (survey lines, and bearings and distances on them) when you export. The full NARWC lists, Effort entries with their leg codes, Transect, Area and Stratum, the NARWC rules and the NARWC export settings."
   },
   "history": [
     {
       "date": "2026-12-08",
       "by": "Spyhop",
-      "changed": "narwc 2.0",
-      "notes": "One template for the three NARWC formats (was narwc-pop, narwc-intermediate and narwc-line-transect): Spyhop suggests the format at export from the survey's data. Transect, Area and Stratum on (blank allowed); the survey-line rule is a note; yes/no columns hold yes or no."
+      "changed": "narwc 2.1",
+      "notes": "For Spyhop 0.89: the resight combining rules (Tools → Resights → Combining resights; the export's choices sighting by sighting are gone), the Crew list (was observers), Shown for events, crew and reticles, and PlatformLat/PlatformLon. Behaviors with no NARWC code are left out at export, without a warning."
     }
   ],
   "settings": {
@@ -32,6 +32,14 @@
     "altitude_unit": "ft",
     "all_species": false,
     "link_resights": false,
+    "resight_combine": {
+      "species": "idrel",
+      "count": "precise",
+      "calves": "largest",
+      "behaviors": "all",
+      "photos": "highest",
+      "position": "count"
+    },
     "reminders": [
       {
         "id": "weather",

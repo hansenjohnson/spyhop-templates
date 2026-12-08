@@ -1,14 +1,14 @@
-name,code,color
-CTD cast,CTD,blue
-Drifter deployed,DRFD,deepskyblue
-Drifter recovered,DRFR,deepskyblue
-Drone flight,UAS,darkviolet
-Acoustic drifter,ACDR,deepskyblue
-Tag deployed,TAG,crimson
-Tagging attempt,TAGA,lightcoral
-Biopsy sample,BIOP,darkgoldenrod
-Biopsy attempt,BIOA,goldenrod
-Mooring deployed,MOOD,teal
-Mooring recovered,MOOR,teal
-Plankton tow,PLNK,seagreen
-Other,OTH,black
+name,code,color,shown
+CTD cast,CTD,blue,yes
+Drifter deployed,DRFD,deepskyblue,yes
+Drifter recovered,DRFR,deepskyblue,yes
+Drone flight,UAS,darkviolet,yes
+Acoustic drifter,ACDR,deepskyblue,yes
+Tag deployed,TAG,crimson,yes
+Tagging attempt,TAGA,lightcoral,yes
+Biopsy sample,BIOP,darkgoldenrod,yes
+Biopsy attempt,BIOA,goldenrod,yes
+Mooring deployed,MOOD,teal,yes
+Mooring recovered,MOOR,teal,yes
+Plankton tow,PLNK,seagreen,yes
+Other,OTH,black,yes
