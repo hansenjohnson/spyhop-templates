@@ -4,6 +4,18 @@ The templates in this repository, newest first. Each entry says which Spyhop the
 computer with an older Spyhop to update before using them. Spyhop's **Survey → Templates → Official templates** lists
 the templates from `index.json` and marks the ones newer than a computer's copy.
 
+## 2026-12-08 — narwc 2.0 (needs Spyhop 0.88)
+
+- **One template for the three NARWC formats**, replacing narwc-pop, narwc-intermediate and narwc-line-transect (they
+  differed only in the default export format, Effort's Transect, Area and Stratum, and one rule). The format is
+  chosen at export: Spyhop 0.88's Tools → NARWC suggests it from the survey's data (POP with no survey line;
+  line-transect when the sightings on survey lines have bearings and distances; otherwise intermediate), and the
+  report says which and why. Computers using one of the old templates can switch to narwc with Survey → Templates.
+- **Transect, Area and Stratum** on Effort are on for every survey; they may be left blank.
+- **The survey-line rule** (a sighting on a survey line has its bearing and distance) is a note, for every survey.
+- The check that each chosen entry has a NARWC code is now Spyhop's own (Entries without a code), and the yes/no
+  columns hold yes or no (Spyhop 0.88).
+
 ## 2026-12-05 — narwc-pop, narwc-intermediate, narwc-line-transect 1.1 (need Spyhop 0.84)
 
 - **Species marker colors** for the whole NARWC list: Spyhop's own colors for the species in its default list (right

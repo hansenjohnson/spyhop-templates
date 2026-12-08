@@ -1,19 +1,19 @@
 {
   "spyhop_template": 3,
-  "min_spyhop": "0.84.0",
-  "made_with": "0.85.0",
+  "min_spyhop": "0.88.0",
+  "made_with": "0.88.0",
   "includes": [],
   "identity": {
-    "name": "narwc-pop",
-    "version": "1.1",
-    "description": "For data submitted to the NARWC Sightings and Effort database in its POP (platforms of opportunity) format: opportunistic and directed surveys from ships or aircraft, on or off watch. The full NARWC lists, Effort entries with their leg codes, the NARWC rules and the NARWC export settings (Tools → NARWC)."
+    "name": "narwc",
+    "version": "2.0",
+    "description": "For data submitted to the NARWC Sightings and Effort database, in any of its three formats: POP (platforms of opportunity), intermediate (survey lines with break-offs) or line-transect (density-grade surveys with distances). Tools → NARWC suggests the format from the survey's data (survey lines, and bearings and distances on them) when you export. The full NARWC lists, Effort entries with their leg codes, Transect, Area and Stratum, the NARWC rules and the NARWC export settings."
   },
   "history": [
     {
-      "date": "2026-12-05",
+      "date": "2026-12-08",
       "by": "Spyhop",
-      "changed": "narwc-pop 1.1",
-      "notes": "Species marker colors; short cue names (Blow, Body, Sub, Splash, Breach, Other); Alt in Effort; the distance unit guessed from the distance (below 5 nm, above 5 m); line-transect: a rule for the bearing and distance on a survey line."
+      "changed": "narwc 2.0",
+      "notes": "One template for the three NARWC formats (was narwc-pop, narwc-intermediate and narwc-line-transect): Spyhop suggests the format at export from the survey's data. Transect, Area and Stratum on (blank allowed); the survey-line rule is a note; yes/no columns hold yes or no."
     }
   ],
   "settings": {
@@ -68,6 +68,7 @@
     "segment_column": "show",
     "event_log": "hide",
     "audio": false,
+    "entry_tab": false,
     "qc_auto_minutes": 0,
     "tracker_stale_min": 30,
     "nav_arrival_nm": 0.1,
@@ -77,7 +78,7 @@
     "nav_eta_speed_kn": 10,
     "nav_show_box": true,
     "narwc_export": {
-      "format": "pop",
+      "format": "auto",
       "fix_interval": 30,
       "offwatch": "0",
       "mapping": {}

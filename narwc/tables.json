@@ -272,7 +272,7 @@
         "time": true,
         "position": true,
         "notes": true,
-        "heading": true,
+        "heading": false,
         "position_hidden": false
       },
       "columns": [

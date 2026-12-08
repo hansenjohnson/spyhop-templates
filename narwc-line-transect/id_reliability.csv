@@ -1,5 +1,0 @@
-name,code,definition
-Possible,1,Unsure of the identification.
-Probable,2,Fairly sure of the identification.
-Definite,3,Sure of the identification.
-Not recorded,9,"Not recorded. (The NARWC export writes this code for vessels, gear, debris and human activity whatever is recorded.)"

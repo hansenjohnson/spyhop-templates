@@ -1,13 +1,13 @@
-"""Build the NARWC templates (narwc-pop, narwc-intermediate, narwc-line-transect) with Spyhop itself.
+"""Build the NARWC template (narwc) with Spyhop itself.
 
     python3 build/build_templates.py <Spyhop source folder> [<out folder>]
 
-<out folder> defaults to this repository's top folder. Each template is written unzipped as <out>/<name>/ (Spyhop can
-use one by web address, e.g. https://github.com/hansenjohnson/spyhop-templates/tree/main/narwc-pop) and zipped as
-<out>/zips/<name>.spyhop-template.zip; <out>/index.json lists them for Spyhop's Survey → Templates → Official
-templates. The lists come from build/lists/ (the full NARWC lists, from the NARWC User's
-Guide v8; see build/lists/README.md). Change a template by changing this script or the lists, then rebuild and
-compare (git diff), so the three stay in step.
+<out folder> defaults to this repository's top folder. The template is written unzipped as <out>/narwc/ (Spyhop can
+use it by web address, https://github.com/hansenjohnson/spyhop-templates/tree/main/narwc) and zipped as
+<out>/zips/narwc.spyhop-template.zip; <out>/index.json lists it for Spyhop's Survey → Templates → Official
+templates. The lists come from build/lists/ (the full NARWC lists, from the NARWC User's Guide v8; see
+build/lists/README.md). Change the template by changing this script or the lists, then rebuild and compare (git diff).
+Up to 1.1 there were three templates, one per NARWC format; from 2.0 (Spyhop 0.88) the format is chosen at export.
 """
 import csv
 import shutil
@@ -24,22 +24,17 @@ sys.path.insert(0, str(SRC))
 from spyhop import tables as T, templates  # noqa: E402
 from spyhop.config import Config  # noqa: E402
 
-VERSION = "1.1"
-MIN_SPYHOP = "0.84.0"
-NOTES = ("Species marker colors; short cue names (Blow, Body, Sub, Splash, Breach, Other); Alt in Effort; the distance unit "
-         "guessed from the distance (below 5 nm, above 5 m); line-transect: a rule for the bearing and distance on a survey line.")
-_END = (" The full NARWC lists, Effort entries with their leg codes, {extra}the NARWC rules and the NARWC export settings "
-        "(Tools → NARWC).")
-FORMATS = {
-    "pop": ("narwc-pop", "For data submitted to the NARWC Sightings and Effort database in its POP (platforms of "
-            "opportunity) format: opportunistic and directed surveys from ships or aircraft, on or off watch." + _END.format(extra="")),
-    "intermediate": ("narwc-intermediate", "For data submitted to the NARWC Sightings and Effort database in its "
-                     "intermediate format: planned survey lines with break-offs to circle, without right-angle distances."
-                     + _END.format(extra="Transect, Area and Stratum, ")),
-    "line-transect": ("narwc-line-transect", "For data submitted to the NARWC Sightings and Effort database in its "
-                      "line-transect format: density-grade surveys along planned lines with dedicated observers."
-                      + _END.format(extra="Transect, Area and Stratum, ")),
-}
+VERSION = "2.0"
+MIN_SPYHOP = "0.88.0"
+NAME = "narwc"
+NOTES = ("One template for the three NARWC formats (was narwc-pop, narwc-intermediate and narwc-line-transect): Spyhop "
+         "suggests the format at export from the survey's data. Transect, Area and Stratum on (blank allowed); the "
+         "survey-line rule is a note; yes/no columns hold yes or no.")
+DESCRIPTION = ("For data submitted to the NARWC Sightings and Effort database, in any of its three formats: POP (platforms "
+               "of opportunity), intermediate (survey lines with break-offs) or line-transect (density-grade surveys with "
+               "distances). Tools → NARWC suggests the format from the survey's data (survey lines, and bearings and "
+               "distances on them) when you export. The full NARWC lists, Effort entries with their leg codes, Transect, "
+               "Area and Stratum, the NARWC rules and the NARWC export settings.")
 COLORS = {"Start": "gray", "ON": "green", "TRANSECT": "royalblue", "CROSS-LEG": "lightseagreen", "DIRECTED": "darkorange",
           "PHOTO-ID": "darkorchid", "FOLLOW": "mediumvioletred", "OFF": "gray", "End": "gray", "Other": "darkgray", "ERROR": "red"}
 # species marker colors: Spyhop's own for the species its default list has (by code), else these in turn (repeating)
@@ -103,7 +98,7 @@ def lists():
     return out          # (animal_heading.csv is kept for reference: AnHead is a bearing, coded at export)
 
 
-def rules(fmt):
+def rules():
     on = ["ON", "TRANSECT", "CROSS-LEG", "DIRECTED", "PHOTO-ID", "FOLLOW"]
     r = lambda level, tab, if_, then, msg: {"on": "yes", "table": tab, "level": level, "if": if_, "then": then,  # noqa: E731
                                            "message": "NARWC: " + msg, "resights": "include"}
@@ -125,17 +120,17 @@ def rules(fmt):
           "Mother and calf needs the number of calves (Calves)."),
         r("warning", "sightings", "Behaviors includes Travelling", "AnHead is not blank",
           "travelling animals should have their heading (AnHead)."),
-    ] + ([
         # line-transect: the declination angles and right-angle distance are worked out afterwards from the sighting's
-        # position (SigLat/SigLon, from Bearing and Dist) and the altitude, so on a survey line those are what's needed
-        r("warning", "sightings", "@effort is TRANSECT", "Bearing is not blank AND Distance is not blank",
-          "on a survey line, a sighting needs its bearing and distance (its position, angles and right-angle distance "
-          "are worked out from them)."),
-    ] if fmt == "line-transect" else [])
+        # position (SigLat/SigLon, from Bearing and Dist) and the altitude, so on a survey line those are what's needed.
+        # 2.0: a note (the export suggests intermediate when some are missing)
+        r("info", "sightings", "@effort is TRANSECT", "Bearing is not blank AND Distance is not blank",
+          "on a survey line, a sighting needs its bearing and distance for the line-transect format (its position, "
+          "angles and right-angle distance are worked out from them); without them the export suggests intermediate."),
+    ]
 
 
-def build(fmt: str) -> Path:
-    name, what = FORMATS[fmt]
+def build() -> Path:
+    name = NAME
     root = Path(tempfile.mkdtemp())
     cfg = Config(root)
     for n, rs in lists().items():
@@ -143,7 +138,7 @@ def build(fmt: str) -> Path:
     items = []
     for tab in ("sightings", "effort"):
         it = T.builtin_default(tab)
-        if tab == "effort" and fmt != "pop":            # LEGNO, BLOCK and STRATUM come from these
+        if tab == "effort":            # LEGNO, BLOCK and STRATUM come from these (intermediate, line-transect)
             for c in it["columns"]:
                 if c["key"] in ("Transect", "Area", "Stratum"):
                     c.pop("off", None)
@@ -151,11 +146,11 @@ def build(fmt: str) -> Path:
             it["columns"].append(dict(SST))
         items.append(it)
     cfg.save_tables(items + [x for x in (cfg.tables or []) if not x.get("builtin")])
-    cfg.save_rules(rules(fmt))
-    cfg.save_settings({"narwc_export": {"format": fmt}, "event_log": "hide", "audio": False,
+    cfg.save_rules(rules())
+    cfg.save_settings({"narwc_export": {"format": "auto"}, "event_log": "hide", "audio": False,
                        "unit_guess": True, "unit_guess_below": 5, "unit_guess_above": 5})
     p = templates.save_template(cfg, name, "Spyhop", f"{name} {VERSION}", NOTES,
-                                ident={"name": name, "version": VERSION, "description": what}, min_spyhop=MIN_SPYHOP)
+                                ident={"name": name, "version": VERSION, "description": DESCRIPTION}, min_spyhop=MIN_SPYHOP)
     zips = OUT / "zips"
     zips.mkdir(parents=True, exist_ok=True)
     shutil.copy(p, zips / f"{name}.spyhop-template.zip")
@@ -173,14 +168,16 @@ def build(fmt: str) -> Path:
 def write_index():
     """index.json: the official templates, for Spyhop's Survey → Templates → Official templates (read from GitHub)."""
     import json
-    items = [{"name": name, "version": VERSION, "description": what, "min_spyhop": MIN_SPYHOP,
-              "file": f"zips/{name}.spyhop-template.zip", "folder": f"{name}/"} for name, what in FORMATS.values()]
+    items = [{"name": NAME, "version": VERSION, "description": DESCRIPTION, "min_spyhop": MIN_SPYHOP,
+              "file": f"zips/{NAME}.spyhop-template.zip", "folder": f"{NAME}/"}]
     (OUT / "index.json").write_text(json.dumps({"format": 1, "templates": items}, indent=2, ensure_ascii=False) + "\n",
                                     encoding="utf-8")
 
 
 if __name__ == "__main__":
-    for f in FORMATS:
-        print("built", build(f))
+    for old in ("narwc-pop", "narwc-intermediate", "narwc-line-transect"):     # 1.1's three templates
+        shutil.rmtree(OUT / old, ignore_errors=True)
+        (OUT / "zips" / f"{old}.spyhop-template.zip").unlink(missing_ok=True)
+    print("built", build())
     write_index()
     print("wrote", OUT / "index.json")
