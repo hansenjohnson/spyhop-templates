@@ -4,6 +4,25 @@ The templates in this repository, newest first. Each entry says which Spyhop the
 computer with an older Spyhop to update before using them. Spyhop's **Survey → Templates → Official templates** lists
 the templates from `index.json` and marks the ones newer than a computer's copy.
 
+## 2026-12-11 — narwc 3.0 (needs Spyhop 0.95)
+
+- **Only the data and the protocol:** Spyhop 0.95 templates carry no settings of a computer's. The template no longer
+  hides the Log tab, switches audio off or sets the distance unit guess; each computer keeps its own. It still has
+  the lists, tables, rules, shortcuts, the data settings, the resight combining rules and the NARWC export settings
+  (now edited in Template → Exports).
+- README: Spyhop's new Template tab (Template → Current, Data collection, Dropdowns, Tables, Rules, Resights, Exports).
+
+## 2026-12-11 — narwc 2.3 (needs Spyhop 0.94)
+
+- The Events table's number column is **No** (was EventNo), with the prefix **event_**: its rows are 1, 2, 3… in the
+  table and event_1, event_2… in the Log, links and on the map (Spyhop 0.94).
+- No Skip on the Events table's ID column (Spyhop 0.93 dropped the option).
+
+## 2026-12-08 — README (no template change)
+
+- Step 4 (Adapt it safely): Spyhop 0.91 no longer checks the template when it's saved or a survey starts; the export
+  lists what the file would miss.
+
 ## 2026-12-08 — narwc 2.2 (needs Spyhop 0.90)
 
 - Effort rows are numbered **EffNo** (Spyhop 0.90; it replaces the effort segment, Seg), and the Events table's number

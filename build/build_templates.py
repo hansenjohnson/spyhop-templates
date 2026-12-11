@@ -24,10 +24,13 @@ sys.path.insert(0, str(SRC))
 from spyhop import tables as T, templates  # noqa: E402
 from spyhop.config import Config  # noqa: E402
 
-VERSION = "2.2"
-MIN_SPYHOP = "0.90.0"
+VERSION = "3.0"
+MIN_SPYHOP = "0.95.0"
 NAME = "narwc"
-NOTES = ("For Spyhop 0.90: Effort rows numbered EffNo (no effort segment) and no number prefix for event tables. "
+NOTES = ("For Spyhop 0.95: only the data and the protocol (lists, tables, rules, shortcuts, data settings, combining resights, "
+         "the export settings); no settings of a computer's (the Log tab, audio, the distance unit guess are each computer's now). "
+         "2.3: the Events table's rows are No 1, 2, 3…, shown as event_1 outside it. "
+         "2.2: Effort rows numbered EffNo (no effort segment). "
          "2.1: the resight combining rules, the Crew list, Shown for events, crew and reticles, PlatformLat/PlatformLon.")
 DESCRIPTION = ("For data submitted to the NARWC Sightings and Effort database, in any of its three formats: POP (platforms "
                "of opportunity), intermediate (survey lines with break-offs) or line-transect (density-grade surveys with "
@@ -147,8 +150,8 @@ def build() -> Path:
     cfg.save_tables(items + [x for x in (cfg.tables or []) if not x.get("builtin")])
     cfg.save_rules(rules())
     from spyhop.combine import DEFAULT as COMBINE
-    cfg.save_settings({"narwc_export": {"format": "auto"}, "resight_combine": dict(COMBINE), "event_log": "hide", "audio": False,
-                       "unit_guess": True, "unit_guess_below": 5, "unit_guess_above": 5})
+    # 3.0: only the template's settings (Spyhop 0.95: the Log tab, audio and the unit guess are each computer's)
+    cfg.save_settings({"narwc_export": {"format": "auto"}, "resight_combine": dict(COMBINE)})
     p = templates.save_template(cfg, name, "Spyhop", f"{name} {VERSION}", NOTES,
                                 ident={"name": name, "version": VERSION, "description": DESCRIPTION}, min_spyhop=MIN_SPYHOP)
     zips = OUT / "zips"

@@ -261,10 +261,15 @@
       "label": "Events",
       "file": "other_events",
       "number": {
-        "column": "EventNo"
+        "column": "No",
+        "prefix": "event_"
       },
       "event": {
         "column": "EventType"
+      },
+      "map": {
+        "column": true,
+        "default": "1"
       },
       "per_parent": "",
       "standard": {
@@ -280,14 +285,13 @@
           "label": "Event",
           "type": "choice",
           "required": true,
-          "help": "What happened (Survey → Dropdowns → Event types).",
+          "help": "What happened (Template → Dropdowns → Event types).",
           "list": "event_types"
         },
         {
           "key": "ID",
           "label": "ID",
           "type": "text",
-          "skip": true,
           "help": "An ID for it if it has one: a tag, a station, a sample…"
         }
       ]
